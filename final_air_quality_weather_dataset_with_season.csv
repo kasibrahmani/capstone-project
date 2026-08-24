@@ -1,0 +1,510 @@
+country,state,city,station,last_update,latitude,longitude,CO,NH3,NO2,OZONE,PM10,PM2.5,SO2,AQI,AQI_Category,Temperature,Humidity,Wind_Speed,Wind_Direction,Pressure,Rainfall,Season
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",2026-08-20 14:00:00,14.675886,77.593027,14.0,4.0,20.0,27.0,68.0,66.0,14.0,120,Moderately Polluted,34.3,40.0,19.0,295.0,967.6,0.1,Monsoon
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",2026-08-20 14:00:00,13.20488,79.097889,17.0,7.0,32.0,32.0,60.0,63.0,24.0,110,Moderately Polluted,34.4,42.0,13.9,311.0,970.5,0.3,Monsoon
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",2026-08-20 14:00:00,16.711754,81.092095,24.0,3.0,20.0,15.0,59.0,57.0,10.0,95,Satisfactory,32.2,64.0,15.4,281.0,1002.1,0.0,Monsoon
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",2026-08-20 14:00:00,16.316553,80.413302,17.0,6.0,31.0,27.0,68.0,58.0,13.0,97,Satisfactory,32.1,60.0,15.2,296.0,999.4,0.1,Monsoon
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",2026-08-20 14:00:00,14.465052,78.824187,27.0,2.0,20.0,42.0,56.0,54.0,11.0,90,Satisfactory,35.2,39.0,20.3,299.0,990.6,0.0,Monsoon
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",2026-08-20 14:00:00,15.83411,78.028546,9.0,6.0,29.0,18.0,39.0,39.0,10.0,65,Satisfactory,32.2,49.0,20.0,302.0,974.0,0.2,Monsoon
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",2026-08-20 14:00:00,16.186555,81.13219,21.0,5.0,17.0,22.0,58.0,53.0,12.0,88,Satisfactory,31.9,64.0,15.9,296.0,1003.6,0.0,Monsoon
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",2026-08-20 14:00:00,14.438164,79.966814,36.0,5.0,28.0,28.0,66.0,66.0,13.0,120,Moderately Polluted,35.1,44.0,15.4,300.0,1001.7,0.0,Monsoon
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2026-08-20 14:00:00,16.9872867,81.7363176,25.0,2.0,7.0,28.0,41.0,25.0,5.0,42,Good,31.6,66.0,17.2,285.0,1001.9,0.0,Monsoon
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",2026-08-20 14:00:00,18.292191,83.897173,74.0,4.0,34.0,22.0,68.0,43.0,15.0,72,Satisfactory,31.5,74.0,10.5,205.0,1000.5,0.0,Monsoon
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",2026-08-20 14:00:00,13.67,79.35,25.0,2.0,48.0,9.0,76.0,23.0,7.0,76,Satisfactory,30.6,38.0,13.5,289.0,907.4,0.2,Monsoon
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",2026-08-20 14:00:00,13.615387,79.40923,25.0,5.0,31.0,34.0,84.0,60.0,18.0,100,Satisfactory,35.2,39.0,11.3,280.0,987.8,0.2,Monsoon
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",2026-08-20 14:00:00,16.536107,80.594233,40.0,5.0,21.0,18.0,54.0,58.0,14.0,97,Satisfactory,32.1,61.0,16.2,289.0,1002.1,0.1,Monsoon
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",2026-08-20 14:00:00,16.509717,80.612222,34.0,5.0,30.0,33.0,62.0,57.0,14.0,95,Satisfactory,32.6,60.0,16.6,290.0,1001.6,0.1,Monsoon
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",2026-08-20 14:00:00,16.554731,80.64911,29.0,5.0,18.0,22.0,56.0,51.0,18.0,85,Satisfactory,32.3,60.0,14.8,286.0,1002.3,0.1,Monsoon
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",2026-08-20 14:00:00,17.72,83.3,17.0,4.0,68.0,29.0,101.0,39.0,18.0,101,Moderately Polluted,30.8,72.0,13.3,220.0,1000.3,0.4,Monsoon
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",2026-08-20 14:00:00,27.103358,93.679645,10.0,1.0,8.0,7.0,38.0,30.0,11.0,50,Good,30.7,69.0,1.4,360.0,983.5,0.0,Monsoon
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",2026-08-20 14:00:00,26.071318,91.87488,58.0,4.0,8.0,23.0,92.0,111.0,27.0,270,Poor,32.8,64.0,5.8,351.0,993.4,0.1,Monsoon
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",2026-08-20 14:00:00,26.2028636,91.70046436,76.0,1.0,2.0,13.0,23.0,17.0,30.0,38,Good,32.7,70.0,4.2,301.0,995.9,0.1,Monsoon
+India,Assam,Guwahati,"LGBI Airport, Guwahati - PCBA",2026-08-20 14:00:00,26.10887,91.589544,33.0,4.0,14.0,14.0,33.0,42.0,11.0,70,Satisfactory,33.1,67.0,5.1,280.0,995.9,0.0,Monsoon
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",2026-08-20 14:00:00,26.1875,91.744194,10.0,4.0,15.5,17.0,61.0,39.0,9.0,65,Satisfactory,32.3,70.0,3.5,325.0,994.4,0.1,Monsoon
+India,Assam,Guwahati,"Railway Colony, Guwahati - PCBA",2026-08-20 14:00:00,26.181742,91.78063,11.0,1.0,3.0,13.0,46.0,45.0,4.0,75,Satisfactory,32.3,70.0,3.5,325.0,995.2,0.1,Monsoon
+India,Assam,Nagaon,"Christianpatty, Nagaon - PCBA",2026-08-20 14:00:00,26.349082,92.68449,20.0,0.0,1.0,10.0,60.0,67.0,11.0,123,Moderately Polluted,33.2,65.0,3.0,322.0,993.9,0.0,Monsoon
+India,Assam,Nalbari,"Bata Chowk, Nalbari - PCBA",2026-08-20 14:00:00,26.446912,91.439057,21.0,6.0,15.0,19.0,35.0,49.0,8.0,82,Satisfactory,32.5,67.0,4.4,258.0,995.5,0.2,Monsoon
+India,Assam,Silchar,"Tarapur, Silchar - PCBA",2026-08-20 14:00:00,24.82827,92.79525,15.0,1.0,21.0,3.0,61.0,35.0,5.0,61,Satisfactory,33.3,63.0,6.4,302.0,998.2,0.0,Monsoon
+India,Assam,Sivasagar,"Girls College, Sivasagar - PCBA",2026-08-20 14:00:00,26.987634,94.636574,15.0,5.0,12.0,18.0,30.0,24.0,7.0,40,Good,31.5,71.0,0.7,270.0,990.7,0.1,Monsoon
+India,Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",2026-08-20 14:00:00,26.146529,87.454184,27.0,4.0,15.0,40.0,36.0,28.0,21.0,47,Good,32.9,66.0,8.2,158.0,995.4,0.0,Monsoon
+India,Bihar,Arrah,"New DM Office, Arrah - BSPCB",2026-08-20 14:00:00,25.5626095,84.663264,56.0,2.0,7.0,7.0,41.0,34.0,5.0,57,Satisfactory,33.5,61.0,12.3,121.0,993.5,0.0,Monsoon
+India,Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",2026-08-20 14:00:00,25.42742023,86.13886079,17.0,16.0,9.0,41.0,100.0,53.0,18.0,100,Satisfactory,33.2,66.0,10.6,129.0,996.2,0.0,Monsoon
+India,Bihar,Bettiah,"Kamalnath Nagar, Bettiah - BSPCB",2026-08-20 14:00:00,26.80365,84.51954,32.0,3.0,29.0,23.0,21.0,23.0,16.0,38,Good,32.8,67.0,12.9,125.0,992.9,0.0,Monsoon
+India,Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",2026-08-20 14:00:00,25.251013,86.989001,27.0,4.0,12.0,18.0,117.0,51.0,22.0,111,Moderately Polluted,34.0,57.0,8.6,169.0,995.1,0.2,Monsoon
+India,Bihar,Bhagalpur,"Mayaganj, Bhagalpur - BSPCB",2026-08-20 14:00:00,25.265194,87.012947,52.0,4.0,17.0,11.0,47.0,57.0,32.0,95,Satisfactory,34.0,57.0,8.6,169.0,995.5,0.2,Monsoon
+India,Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",2026-08-20 14:00:00,25.7808257,84.7446768,89.0,4.0,1.0,3.0,113.0,93.0,28.0,210,Poor,33.9,57.0,14.0,128.0,994.1,0.2,Monsoon
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",2026-08-20 14:00:00,24.7955,84.9994,11.0,4.0,9.0,28.0,61.0,59.0,7.0,98,Satisfactory,34.0,54.0,8.9,126.0,987.5,0.1,Monsoon
+India,Bihar,Gaya,"Kareemganj, Gaya - BSPCB",2026-08-20 14:00:00,24.792403,84.992416,44.0,1.0,15.5,27.0,106.0,66.0,41.0,120,Moderately Polluted,34.0,54.0,8.9,126.0,987.6,0.1,Monsoon
+India,Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",2026-08-20 14:00:00,24.762518,84.982348,22.0,7.0,26.0,23.0,38.0,32.0,8.0,53,Satisfactory,34.0,54.0,8.9,126.0,986.0,0.1,Monsoon
+India,Bihar,Hajipur,"Industrial Area, Hajipur - BSPCB",2026-08-20 14:00:00,25.697189,85.2459,24.0,9.0,13.0,35.0,41.0,44.0,5.0,73,Satisfactory,33.4,61.0,13.2,135.0,995.1,0.1,Monsoon
+India,Bihar,Katihar,"Mirchaibari, Katihar - BSPCB",2026-08-20 14:00:00,25.560083,87.553265,85.0,1.0,2.0,31.0,31.0,31.0,22.0,52,Satisfactory,33.4,61.0,7.7,147.0,996.9,0.0,Monsoon
+India,Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",2026-08-20 14:00:00,26.0881305,87.93840336,14.0,3.0,7.0,33.0,41.0,43.0,8.0,72,Satisfactory,33.1,67.0,7.3,169.0,996.0,0.0,Monsoon
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",2026-08-20 14:00:00,27.308328,84.531742,31.0,1.0,14.0,29.0,74.0,39.0,17.0,74,Satisfactory,31.9,67.0,12.0,129.0,988.3,0.0,Monsoon
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",2026-08-20 14:00:00,26.63086,84.90051,12.0,1.0,3.0,56.0,17.0,17.0,3.0,56,Satisfactory,32.8,63.0,13.5,126.0,993.3,0.2,Monsoon
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",2026-08-20 14:00:00,25.376776,86.471523,36.0,3.0,12.0,14.0,48.0,32.0,74.0,92,Satisfactory,33.6,62.0,12.7,141.0,995.7,0.0,Monsoon
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",2026-08-20 14:00:00,26.11442,85.39813,20.0,9.0,15.0,12.0,40.0,40.0,5.0,67,Satisfactory,33.3,62.0,11.9,129.0,994.7,0.0,Monsoon
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",2026-08-20 14:00:00,26.1403345,85.3650192,18.0,1.0,6.0,26.0,36.0,31.0,21.0,52,Satisfactory,33.3,62.0,11.9,129.0,994.6,0.0,Monsoon
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",2026-08-20 14:00:00,25.586562,85.043586,32.0,9.0,23.0,21.0,62.0,52.0,6.0,87,Satisfactory,33.1,64.0,12.2,134.0,994.2,0.1,Monsoon
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",2026-08-20 14:00:00,25.592539,85.227158,57.0,6.0,6.0,60.0,101.0,43.0,12.0,101,Moderately Polluted,33.1,62.0,12.8,138.0,994.7,0.2,Monsoon
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",2026-08-20 14:00:00,25.619651,85.147382,48.0,5.0,5.0,39.0,77.0,33.0,9.0,77,Satisfactory,33.3,61.0,12.1,136.0,994.3,0.1,Monsoon
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",2026-08-20 14:00:00,25.599486,85.113666,10.0,3.0,30.0,28.0,40.0,35.0,11.0,58,Satisfactory,33.3,61.0,12.1,136.0,993.5,0.1,Monsoon
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",2026-08-20 14:00:00,25.596727,85.085624,22.0,5.0,24.0,23.0,103.0,97.0,5.0,223,Poor,33.3,61.0,12.1,136.0,994.6,0.1,Monsoon
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",2026-08-20 14:00:00,25.366336,87.117468,57.0,4.0,18.0,25.0,20.0,25.0,16.0,42,Good,34.2,56.0,7.2,152.0,996.2,0.1,Monsoon
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",2026-08-20 14:00:00,25.892357,86.590325,40.0,4.0,7.0,14.0,49.0,18.0,17.0,49,Good,32.8,71.0,10.3,134.0,995.9,0.0,Monsoon
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",2026-08-20 14:00:00,25.859655,85.77944,25.0,1.0,8.0,6.0,58.0,83.0,12.0,177,Moderately Polluted,33.2,62.0,13.4,139.0,994.8,0.1,Monsoon
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",2026-08-20 14:00:00,24.952822,84.002396,12.0,3.0,2.0,17.0,16.0,11.0,4.0,18,Good,32.3,67.0,9.7,114.0,988.6,0.0,Monsoon
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",2026-08-20 14:00:00,26.2271665,84.3570427,70.0,1.0,2.0,7.0,105.0,77.0,15.0,157,Moderately Polluted,32.7,67.0,13.0,115.0,993.3,0.0,Monsoon
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",2026-08-20 14:00:00,30.735567,76.775714,34.0,11.0,8.0,6.0,34.0,25.0,5.0,42,Good,32.5,68.0,5.1,302.0,965.7,0.1,Monsoon
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",2026-08-20 14:00:00,30.751462,76.762879,23.0,29.0,10.0,25.0,56.0,31.0,6.0,56,Satisfactory,32.7,65.0,5.5,287.0,965.8,0.0,Monsoon
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",2026-08-20 14:00:00,30.719859,76.738637,32.0,21.0,38.0,11.0,25.0,7.0,4.0,48,Good,32.4,68.0,5.4,300.0,967.1,0.0,Monsoon
+India,Chhattisgarh,Bhilai,"32Bungalows, Bhilai - CECB",2026-08-20 14:00:00,21.194815,81.31477,11.0,5.0,7.0,12.0,42.0,25.0,12.0,42,Good,29.8,65.0,15.7,261.0,969.4,0.3,Monsoon
+India,Chhattisgarh,Bhilai,"Civic Center, Bhilai - Bhilai Steel Plant",2026-08-20 14:00:00,21.185571,81.343175,20.0,1.0,16.0,11.0,19.0,11.0,10.0,20,Good,29.8,65.0,15.7,261.0,969.8,0.3,Monsoon
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",2026-08-20 14:00:00,21.224231,81.40835,12.0,7.0,15.0,13.0,33.0,31.0,17.0,52,Satisfactory,29.4,67.0,15.4,260.0,969.3,0.1,Monsoon
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",2026-08-20 14:00:00,22.08815,82.13737,20.0,4.0,15.5,18.0,61.0,39.0,9.0,65,Satisfactory,29.5,71.0,12.2,242.0,971.6,0.0,Monsoon
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",2026-08-20 14:00:00,22.118125,83.140608,17.0,2.0,8.0,40.0,20.0,15.0,6.0,40,Good,30.1,71.0,13.3,254.0,972.9,0.1,Monsoon
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",2026-08-20 14:00:00,22.368195,82.746431,13.0,1.0,8.0,6.0,61.0,39.0,9.0,65,Satisfactory,28.7,76.0,8.6,219.0,967.2,0.0,Monsoon
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",2026-08-20 14:00:00,22.12665,83.483212,25.0,2.0,11.0,4.0,24.0,8.0,14.0,24,Good,28.8,74.0,10.6,231.0,973.0,0.1,Monsoon
+India,Chhattisgarh,Milupara,"Govt. Higher Secondary School, Milupara - CECB",2026-08-20 14:00:00,22.1910172,83.5197009,27.0,1.0,24.0,49.0,16.0,14.0,15.0,49,Good,28.6,75.0,9.0,226.0,971.8,0.2,Monsoon
+India,Chhattisgarh,Raipur,"AIIMS, Raipur - CECB",2026-08-20 14:00:00,21.258815,81.578979,23.0,3.0,2.0,16.0,35.0,28.0,4.0,47,Good,29.8,66.0,14.5,251.0,970.8,0.0,Monsoon
+India,Chhattisgarh,Raipur,"Bhatagaon New ISBT, Raipur - CECB",2026-08-20 14:00:00,21.219665,81.630094,19.0,2.0,2.0,4.0,40.0,19.0,3.0,40,Good,29.6,66.0,15.6,259.0,971.2,0.1,Monsoon
+India,Chhattisgarh,Raipur,"Krishak Nagar, Raipur - CECB",2026-08-20 14:00:00,21.237755,81.705301,12.0,4.0,4.0,6.0,29.0,25.0,7.0,42,Good,29.7,67.0,14.5,250.0,971.0,0.0,Monsoon
+India,Chhattisgarh,Raipur,"Siltara Phase-II, Raipur - CECB",2026-08-20 14:00:00,21.371751,81.664929,17.0,2.0,26.0,6.0,75.0,45.0,19.0,75,Satisfactory,30.1,67.0,15.1,244.0,972.2,0.0,Monsoon
+India,Chhattisgarh,Tumidih,"OP Jindal Industrial Park, Tumidih - CECB",2026-08-20 14:00:00,22.06631475,83.33820077,18.0,4.0,15.5,12.0,61.0,39.0,9.0,65,Satisfactory,29.7,74.0,11.8,247.0,968.7,0.0,Monsoon
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2026-08-20 14:00:00,28.815329,77.15301,23.0,7.0,43.0,10.0,107.0,85.0,6.0,183,Moderately Polluted,33.1,63.0,5.6,299.0,978.8,0.0,Monsoon
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2026-08-20 14:00:00,28.647622,77.315809,107.0,3.0,28.0,5.0,172.0,260.0,30.0,500,Severe,33.3,60.0,3.3,311.0,979.6,0.0,Monsoon
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2026-08-20 14:00:00,28.695381,77.181665,72.0,7.0,25.0,8.0,111.0,71.0,14.0,137,Moderately Polluted,33.3,62.0,4.1,304.0,978.4,0.0,Monsoon
+India,Delhi,Delhi,"Aya Nagar, Delhi - IITM",2026-08-20 14:00:00,28.4706914,77.1099364,22.0,4.0,29.0,25.0,96.0,44.0,9.0,96,Satisfactory,32.5,62.0,5.7,314.0,973.1,0.0,Monsoon
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2026-08-20 14:00:00,28.7762,77.051074,23.0,7.0,7.0,16.0,127.0,243.0,11.0,395,Very Poor,33.0,62.0,6.3,301.0,978.5,0.0,Monsoon
+India,Delhi,Delhi,"Burari Crossing, Delhi - IITM",2026-08-20 14:00:00,28.7256504,77.2011573,50.0,4.0,15.0,34.0,95.0,72.0,9.0,140,Moderately Polluted,33.3,62.0,4.1,304.0,979.6,0.0,Monsoon
+India,Delhi,Delhi,"CRRI Mathura Road, Delhi - IITM",2026-08-20 14:00:00,28.5512005,77.2735737,51.0,4.0,21.0,24.0,112.0,62.0,9.0,108,Moderately Polluted,33.3,60.0,3.7,309.0,978.5,0.0,Monsoon
+India,Delhi,Delhi,"Cantonment Area, Delhi - DPCC",2026-08-20 14:00:00,28.594169,77.1251,59.0,3.0,9.0,4.0,73.0,20.0,2.0,73,Satisfactory,33.0,61.0,4.9,306.0,977.5,0.0,Monsoon
+India,Delhi,Delhi,"Chandni Chowk, Delhi - IITM",2026-08-20 14:00:00,28.656756,77.227234,78.0,6.0,15.0,12.0,122.0,69.0,8.0,130,Moderately Polluted,33.3,60.0,3.3,311.0,977.4,0.0,Monsoon
+India,Delhi,Delhi,"Commonwealth Sports Complex, Delhi - DPCC",2026-08-20 14:00:00,28.615828,77.271992,47.0,2.0,28.0,40.0,88.0,64.0,7.0,113,Moderately Polluted,33.3,60.0,3.3,311.0,979.7,0.0,Monsoon
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2026-08-20 14:00:00,28.7500499,77.1112615,11.0,10.0,25.0,15.0,80.0,61.0,35.0,103,Moderately Polluted,33.1,63.0,5.6,299.0,978.7,0.0,Monsoon
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-08-20 14:00:00,28.498571,77.26484,45.0,6.0,25.0,18.0,93.0,51.0,6.0,93,Satisfactory,33.3,59.0,4.1,315.0,975.0,0.0,Monsoon
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC ",2026-08-20 14:00:00,28.5710274,77.0719006,46.0,5.0,36.0,10.0,122.0,38.0,53.0,115,Moderately Polluted,33.0,61.0,4.9,306.0,978.7,0.0,Monsoon
+India,Delhi,Delhi,"IGI Airport (T3), Delhi - IITM",2026-08-20 14:00:00,28.5627763,77.1180053,35.0,4.0,55.0,55.0,96.0,46.0,9.0,96,Satisfactory,33.0,61.0,4.9,306.0,977.0,0.0,Monsoon
+India,Delhi,Delhi,"IGNOU_Maidan Garhi, Delhi - DPCC",2026-08-20 14:00:00,28.493624,77.201159,43.0,6.0,7.0,8.0,78.0,21.0,6.0,78,Satisfactory,32.7,62.0,4.6,306.0,973.1,0.0,Monsoon
+India,Delhi,Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",2026-08-20 14:00:00,28.6811736,77.3025234,12.0,5.0,26.0,21.0,87.0,63.0,18.0,110,Moderately Polluted,33.3,60.0,3.3,311.0,979.5,0.0,Monsoon
+India,Delhi,Delhi,"IIT Delhi, Delhi - IITM",2026-08-20 14:00:00,28.54246,77.191651,19.0,4.0,25.0,14.0,128.0,55.0,9.0,119,Moderately Polluted,33.0,61.0,3.9,298.0,976.9,0.0,Monsoon
+India,Delhi,Delhi,"IMD Lodhi Road, Delhi - IITM",2026-08-20 14:00:00,28.5918245,77.2273074,26.0,4.0,14.0,28.0,93.0,54.0,9.0,93,Satisfactory,33.0,61.0,3.9,298.0,979.0,0.0,Monsoon
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2026-08-20 14:00:00,28.628624,77.24106,46.0,4.0,58.0,18.0,109.0,54.0,17.0,106,Moderately Polluted,33.3,60.0,3.3,311.0,979.3,0.0,Monsoon
+India,Delhi,Delhi,"JNU, Delhi - DPCC",2026-08-20 14:00:00,28.540721,77.168544,33.0,2.0,24.0,8.0,80.0,54.0,2.0,90,Satisfactory,33.0,61.0,3.9,298.0,973.7,0.0,Monsoon
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2026-08-20 14:00:00,28.73282,77.170633,69.0,9.0,25.0,8.0,144.0,86.0,10.0,187,Moderately Polluted,33.3,62.0,4.1,304.0,979.0,0.0,Monsoon
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2026-08-20 14:00:00,28.58028,77.233829,25.0,7.0,11.0,21.0,102.0,98.0,6.0,227,Poor,33.0,61.0,3.9,298.0,979.5,0.0,Monsoon
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2026-08-20 14:00:00,28.611281,77.237738,22.0,6.0,44.0,25.0,90.0,46.0,18.0,90,Satisfactory,33.3,60.0,3.3,311.0,978.9,0.0,Monsoon
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2026-08-20 14:00:00,28.636429,77.201067,56.0,8.0,15.5,12.0,97.0,90.0,10.0,200,Moderately Polluted,33.3,61.0,3.3,299.0,977.3,0.0,Monsoon
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2026-08-20 14:00:00,28.684678,77.076574,39.0,7.0,64.0,5.0,100.0,41.0,7.0,100,Satisfactory,33.7,57.0,4.8,304.0,979.2,0.0,Monsoon
+India,Delhi,Delhi,"NSIT Dwarka, Delhi - CPCB",2026-08-20 14:00:00,28.60909,77.0325413,17.0,6.0,31.0,55.0,67.0,49.0,16.0,82,Satisfactory,33.7,57.0,4.8,304.0,978.8,0.0,Monsoon
+India,Delhi,Delhi,"NSUT Jaffarpur, Delhi - DPCC",2026-08-20 14:00:00,28.594004,76.909423,32.0,4.0,15.0,20.0,79.0,54.0,0.0,90,Satisfactory,33.3,60.0,6.3,329.0,978.9,0.2,Monsoon
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2026-08-20 14:00:00,28.570173,76.933762,19.0,5.0,16.0,14.0,90.0,40.0,17.0,90,Satisfactory,33.1,61.0,6.3,321.0,979.1,0.0,Monsoon
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2026-08-20 14:00:00,28.822836,77.101981,28.0,8.0,26.0,16.0,92.0,63.0,14.0,110,Moderately Polluted,32.9,63.0,6.1,294.0,978.8,0.1,Monsoon
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2026-08-20 14:00:00,28.56789,77.250515,45.0,6.0,33.0,20.0,117.0,66.0,11.0,120,Moderately Polluted,33.3,60.0,3.7,309.0,978.5,0.0,Monsoon
+India,Delhi,Delhi,"North Campus, DU, Delhi - IITM",2026-08-20 14:00:00,28.6573814,77.1585447,11.0,4.0,163.0,34.0,126.0,126.0,9.0,305,Very Poor,33.3,61.0,3.3,299.0,976.9,0.0,Monsoon
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2026-08-20 14:00:00,28.530785,77.271255,58.0,7.0,32.0,16.0,104.0,55.0,6.0,103,Moderately Polluted,33.3,59.0,4.1,315.0,977.3,0.0,Monsoon
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2026-08-20 14:00:00,28.623763,77.287209,40.0,9.0,30.0,18.0,104.0,47.0,2.0,103,Moderately Polluted,33.3,60.0,3.3,311.0,979.8,0.0,Monsoon
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2026-08-20 14:00:00,28.674045,77.131023,40.0,3.0,22.0,14.0,109.0,66.0,38.0,120,Moderately Polluted,33.3,61.0,3.3,299.0,978.3,0.0,Monsoon
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2026-08-20 14:00:00,28.639652,77.146275,76.0,10.0,45.0,1.0,121.0,51.0,7.0,114,Moderately Polluted,33.3,61.0,3.3,299.0,978.3,0.0,Monsoon
+India,Delhi,Delhi,"Pusa, Delhi - IITM",2026-08-20 14:00:00,28.63611,77.173332,21.0,4.0,41.0,51.0,88.0,51.0,9.0,88,Satisfactory,33.3,61.0,3.3,299.0,976.2,0.0,Monsoon
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2026-08-20 14:00:00,28.563262,77.186937,38.0,5.0,37.0,16.0,122.0,93.0,19.0,210,Poor,33.0,61.0,3.9,298.0,977.5,0.0,Monsoon
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2026-08-20 14:00:00,28.732528,77.11992,45.0,4.0,4.0,10.0,128.0,91.0,10.0,203,Poor,33.3,62.0,4.1,304.0,978.9,0.0,Monsoon
+India,Delhi,Delhi,"Shadipur, Delhi - CPCB",2026-08-20 14:00:00,28.6514781,77.1473105,22.0,9.0,42.0,30.0,74.0,36.0,22.0,74,Satisfactory,33.3,61.0,3.3,299.0,977.9,0.0,Monsoon
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2026-08-20 14:00:00,28.5504249,77.2159377,17.0,7.0,28.0,14.0,121.0,74.0,35.0,147,Moderately Polluted,33.0,61.0,3.9,298.0,977.5,0.0,Monsoon
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2026-08-20 14:00:00,28.710508,77.249485,40.0,13.0,22.0,27.0,112.0,87.0,6.0,190,Moderately Polluted,33.2,61.0,3.6,307.0,979.6,0.0,Monsoon
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2026-08-20 14:00:00,28.531346,77.190156,37.0,3.0,24.0,15.0,89.0,57.0,46.0,95,Satisfactory,32.7,62.0,4.6,306.0,976.7,0.0,Monsoon
+India,Delhi,Delhi,"Talkatora Garden, Delhi - DPCC",2026-08-20 14:00:00,28.62181,77.1944633,38.0,2.0,19.0,13.0,77.0,54.0,1.0,90,Satisfactory,33.3,61.0,3.3,299.0,977.2,0.0,Monsoon
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2026-08-20 14:00:00,28.672342,77.31526,61.0,6.0,37.0,25.0,110.0,62.0,8.0,107,Moderately Polluted,33.3,60.0,3.3,311.0,979.8,0.0,Monsoon
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2026-08-20 14:00:00,28.699793,77.165453,86.0,4.0,39.0,6.0,153.0,99.0,20.0,230,Poor,33.3,62.0,4.1,304.0,978.5,0.0,Monsoon
+India,Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",2026-08-20 14:00:00,23.107969,72.574648,28.0,6.0,17.0,7.0,86.0,53.0,8.0,88,Satisfactory,31.2,63.0,10.7,253.0,998.8,0.0,Monsoon
+India,Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",2026-08-20 14:00:00,22.977134,72.553024,3.0,3.0,66.0,23.0,110.0,55.0,6.0,107,Moderately Polluted,31.7,61.0,11.7,247.0,1000.3,0.0,Monsoon
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2026-08-20 14:00:00,23.002657,72.591912,49.0,4.0,41.0,34.0,88.0,63.0,31.0,110,Moderately Polluted,31.7,60.0,10.4,253.0,999.6,0.0,Monsoon
+India,Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",2026-08-20 14:00:00,23.020509,72.579261,48.0,1.0,8.0,8.0,71.0,24.0,7.0,71,Satisfactory,31.7,60.0,10.4,253.0,999.6,0.0,Monsoon
+India,Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",2026-08-20 14:00:00,23.016834,72.625775,79.0,6.0,53.0,5.0,84.0,50.0,32.0,84,Satisfactory,31.7,60.0,10.4,253.0,999.4,0.0,Monsoon
+India,Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",2026-08-20 14:00:00,23.041137,72.456691,23.0,3.0,21.0,13.0,51.0,45.0,3.0,75,Satisfactory,31.5,63.0,12.5,252.0,1000.0,0.0,Monsoon
+India,Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",2026-08-20 14:00:00,23.023389,72.515201,53.0,1.0,24.0,14.0,55.0,50.0,3.0,83,Satisfactory,31.4,62.0,10.6,252.0,998.3,0.0,Monsoon
+India,Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",2026-08-20 14:00:00,23.076793,72.627874,28.0,2.0,22.0,5.0,93.0,27.0,16.0,93,Satisfactory,31.2,63.0,10.7,253.0,999.2,0.0,Monsoon
+India,Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",2026-08-20 14:00:00,21.613267,73.010555,45.0,4.0,23.0,32.0,61.0,24.0,13.0,61,Satisfactory,30.3,66.0,15.8,253.0,1003.8,0.1,Monsoon
+India,Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",2026-08-20 14:00:00,21.755417,72.139056,59.0,5.0,44.0,20.0,59.0,25.0,7.0,59,Satisfactory,32.3,60.0,16.8,232.0,1002.3,0.0,Monsoon
+India,Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",2026-08-20 14:00:00,23.163798,72.677768,25.0,5.0,23.0,4.0,88.0,38.0,5.0,88,Satisfactory,31.2,63.0,13.5,241.0,998.4,0.0,Monsoon
+India,Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",2026-08-20 14:00:00,23.243639,72.68994,27.0,1.0,7.0,3.0,107.0,26.0,2.0,105,Moderately Polluted,31.2,62.0,15.1,234.0,996.8,0.0,Monsoon
+India,Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",2026-08-20 14:00:00,23.221714,72.654328,16.0,1.0,5.0,18.0,59.0,43.0,4.0,72,Satisfactory,31.2,63.0,15.5,234.0,996.4,0.0,Monsoon
+India,Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",2026-08-20 14:00:00,23.59315,72.372792,44.0,0.0,4.0,9.0,71.0,36.0,14.0,71,Satisfactory,33.0,49.0,12.1,253.0,995.2,0.0,Monsoon
+India,Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",2026-08-20 14:00:00,22.410802,73.097923,38.0,4.0,10.0,18.0,52.0,47.0,3.0,78,Satisfactory,31.3,58.0,12.6,253.0,1001.5,0.0,Monsoon
+India,Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro ",2026-08-20 14:00:00,22.248853,70.776774,41.0,1.0,7.0,9.0,43.0,24.0,9.0,43,Good,32.2,57.0,16.4,261.0,990.4,0.0,Monsoon
+India,Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",2026-08-20 14:00:00,21.217779,72.834787,49.0,1.0,16.0,8.0,59.0,34.0,8.0,59,Satisfactory,30.4,67.0,15.0,244.0,1004.7,0.1,Monsoon
+India,Gujarat,Surat,"Science Center, Surat - SMC",2026-08-20 14:00:00,21.170046,72.795405,38.0,4.0,4.0,18.0,41.0,39.0,16.0,65,Satisfactory,29.9,71.0,17.1,242.0,1005.5,0.2,Monsoon
+India,Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",2026-08-20 14:00:00,22.320153,73.216285,75.0,3.0,11.0,3.0,69.0,46.0,7.0,77,Satisfactory,31.5,56.0,13.5,251.0,1001.6,0.0,Monsoon
+India,Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",2026-08-20 14:00:00,20.362421,72.918013,25.0,3.0,15.0,10.0,47.0,21.0,12.0,47,Good,29.7,71.0,19.2,262.0,1004.6,0.1,Monsoon
+India,Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",2026-08-20 14:00:00,22.969611,72.6435,45.0,5.0,36.0,13.0,118.0,94.0,24.0,213,Poor,31.8,59.0,11.5,247.0,1000.0,0.0,Monsoon
+India,Haryana,Ambala,"Patti Mehar, Ambala - HSPCB",2026-08-20 14:00:00,30.379589,76.778328,36.0,6.0,6.0,33.0,117.0,53.0,84.0,111,Moderately Polluted,32.5,73.0,3.8,311.0,973.0,0.0,Monsoon
+India,Haryana,Bahadurgarh,"Arya Nagar, Bahadurgarh - HSPCB",2026-08-20 14:00:00,28.6701,76.9254,32.0,8.0,26.0,40.0,82.0,47.0,8.0,82,Satisfactory,33.2,62.0,5.6,315.0,979.1,0.1,Monsoon
+India,Haryana,Ballabgarh,"Nathu Colony, Ballabgarh - HSPCB",2026-08-20 14:00:00,28.3419248,77.319699,19.0,5.0,20.0,24.0,62.0,39.0,2.0,65,Satisfactory,33.5,57.0,4.1,326.0,979.8,0.0,Monsoon
+India,Haryana,Bhiwani,"H.B. Colony, Bhiwani - HSPCB",2026-08-20 14:00:00,28.806223,76.141105,20.0,9.0,15.0,22.0,70.0,50.0,4.0,83,Satisfactory,33.5,61.0,2.7,266.0,978.7,0.0,Monsoon
+India,Haryana,Charkhi Dadri,"Mini Secretariat, Charkhi Dadri - HSPCB",2026-08-20 14:00:00,28.593883,76.270653,15.0,6.0,16.0,29.0,98.0,205.0,8.0,365,Very Poor,33.5,59.0,4.1,293.0,978.5,0.0,Monsoon
+India,Haryana,Dharuhera,"Municipal Corporation Office, Dharuhera -  HSPCB",2026-08-20 14:00:00,28.2068,76.7997,41.0,7.0,25.0,16.0,75.0,79.0,8.0,163,Moderately Polluted,33.0,59.0,6.1,320.0,975.5,0.0,Monsoon
+India,Haryana,Faridabad,"New Industrial Town, Faridabad - HSPCB",2026-08-20 14:00:00,28.39072,77.30059,20.0,11.0,26.0,14.0,76.0,66.0,11.0,120,Moderately Polluted,33.5,57.0,4.1,326.0,979.8,0.0,Monsoon
+India,Haryana,Faridabad,"Sector 11, Faridabad - HSPCB",2026-08-20 14:00:00,28.376058,77.315741,62.0,9.0,32.0,16.0,161.0,210.0,8.0,369,Very Poor,33.5,57.0,4.1,326.0,980.1,0.0,Monsoon
+India,Haryana,Faridabad,"Sector 30, Faridabad - HSPCB",2026-08-20 14:00:00,28.4417,77.3217,56.0,13.0,38.0,16.0,101.0,156.0,3.0,328,Very Poor,33.5,56.0,4.2,324.0,980.4,0.0,Monsoon
+India,Haryana,Fatehabad,"Huda Sector, Fatehabad - HSPCB",2026-08-20 14:00:00,29.503664,75.467934,47.0,14.0,19.0,68.0,33.0,19.0,54.0,68,Satisfactory,35.0,56.0,3.0,163.0,978.4,0.0,Monsoon
+India,Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IITM",2026-08-20 14:00:00,28.422681,77.148944,58.0,4.0,14.0,26.0,84.0,55.0,9.0,92,Satisfactory,32.5,62.0,5.7,314.0,974.8,0.0,Monsoon
+India,Haryana,Gurugram,"Sector-51, Gurugram - HSPCB",2026-08-20 14:00:00,28.4227,77.0667,14.0,14.0,43.0,40.0,99.0,87.0,7.0,190,Moderately Polluted,32.5,62.0,5.7,314.0,977.1,0.0,Monsoon
+India,Haryana,Gurugram,"Teri Gram, Gurugram - HSPCB",2026-08-20 14:00:00,28.4275,77.1465,29.0,14.0,52.0,26.0,122.0,155.0,12.0,327,Very Poor,32.5,62.0,5.7,314.0,974.8,0.0,Monsoon
+India,Haryana,Gurugram,"Vikas Sadan, Gurugram - HSPCB",2026-08-20 14:00:00,28.4501238,77.0263051,40.0,4.0,11.0,12.0,69.0,70.0,18.0,133,Moderately Polluted,32.7,60.0,5.9,317.0,978.2,0.0,Monsoon
+India,Haryana,Hisar,"Urban Estate-II, Hisar - HSPCB",2026-08-20 14:00:00,29.14056,75.744941,35.0,12.0,29.0,38.0,87.0,51.0,16.0,87,Satisfactory,36.0,47.0,2.1,301.0,978.9,0.0,Monsoon
+India,Haryana,Jind,"Police Lines, Jind - HSPCB",2026-08-20 14:00:00,29.307814,76.337619,6.0,5.0,13.0,10.0,35.0,53.0,28.0,88,Satisfactory,34.0,63.0,5.6,295.0,977.3,0.0,Monsoon
+India,Haryana,Kaithal,"Rishi Nagar, Kaithal - HSPCB",2026-08-20 14:00:00,29.8006,76.4155,20.0,5.0,22.0,39.0,91.0,76.0,98.0,153,Moderately Polluted,33.8,60.0,6.0,299.0,976.0,0.0,Monsoon
+India,Haryana,Karnal,"Sector-12, Karnal - HSPCB",2026-08-20 14:00:00,29.6953,77.0027,49.0,8.0,15.0,12.0,57.0,51.0,12.0,85,Satisfactory,32.8,67.0,5.0,291.0,975.3,0.0,Monsoon
+India,Haryana,Kurukshetra,"Sector-7, Kurukshetra - HSPCB",2026-08-20 14:00:00,29.966942,76.875879,15.0,5.0,16.0,20.0,65.0,59.0,7.0,98,Satisfactory,33.0,71.0,3.3,306.0,974.1,0.0,Monsoon
+India,Haryana,Mandikhera,"General Hospital, Mandikhera(Nuh) - HSPCB",2026-08-20 14:00:00,27.9002,76.9938,44.0,7.0,16.0,47.0,31.0,26.0,18.0,47,Good,33.3,56.0,6.3,15.0,980.6,0.0,Monsoon
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2026-08-20 14:00:00,28.360699,76.93609,9.0,13.0,39.0,15.0,95.0,114.0,12.0,280,Poor,32.8,60.0,5.5,311.0,975.4,0.0,Monsoon
+India,Haryana,Palwal,"Shyam Nagar, Palwal - HSPCB",2026-08-20 14:00:00,28.1485564,77.3320667,85.0,6.0,24.0,10.0,107.0,40.0,13.0,105,Moderately Polluted,32.8,64.0,6.1,337.0,980.6,0.0,Monsoon
+India,Haryana,Panchgaon,"Amity University, Panchgaon - IITM",2026-08-20 14:00:00,28.3153,76.9143,84.0,3.0,28.0,18.0,53.0,62.0,13.0,107,Moderately Polluted,32.5,61.0,5.9,310.0,972.8,0.0,Monsoon
+India,Haryana,Panchkula,"Sector-6, Panchkula - HSPCB ",2026-08-20 14:00:00,30.7057778,76.85318056,19.0,4.0,30.0,47.0,61.0,27.0,11.0,61,Satisfactory,33.2,66.0,4.7,298.0,965.1,0.1,Monsoon
+India,Haryana,Panipat,"Sector-18, Panipat - HSPCB",2026-08-20 14:00:00,29.432304,76.972765,31.0,10.0,7.0,49.0,133.0,150.0,49.0,323,Very Poor,33.2,61.0,5.0,319.0,976.7,0.1,Monsoon
+India,Haryana,Rohtak,"MD University, Rohtak - HSPCB",2026-08-20 14:00:00,28.52123,76.37138,38.0,4.0,9.0,27.0,65.0,55.0,11.0,92,Satisfactory,33.5,57.0,3.8,295.0,978.0,0.0,Monsoon
+India,Haryana,Sirsa,"F-Block, Sirsa - HSPCB",2026-08-20 14:00:00,29.5364,75.0158,85.0,13.0,20.0,42.0,93.0,55.0,37.0,93,Satisfactory,35.4,52.0,1.9,112.0,980.3,0.0,Monsoon
+India,Haryana,Sonipat,"Murthal, Sonipat - HSPCB",2026-08-20 14:00:00,29.0272,77.0621,19.0,9.0,7.0,50.0,78.0,12.0,18.0,78,Satisfactory,32.7,66.0,4.8,283.0,978.4,0.1,Monsoon
+India,Haryana,Yamuna Nagar,"Gobind Pura, Yamuna Nagar - HSPCB",2026-08-20 14:00:00,30.1480566,77.2893471,47.0,4.0,16.0,57.0,73.0,62.0,12.0,107,Moderately Polluted,32.5,72.0,1.8,6.0,971.5,0.0,Monsoon
+India,Himachal Pradesh,Baddi,"HIMUDA Complex Phase-1, Baddi - HPPCB",2026-08-20 14:00:00,30.943887,76.801991,105.0,4.0,13.0,29.0,81.0,54.0,9.0,90,Satisfactory,31.8,62.0,2.5,330.0,956.2,0.0,Monsoon
+India,Jammu and Kashmir,Pampore,"Khrew, Pampore - JKPCC",2026-08-20 14:00:00,34.031606,75.009712,25.0,4.0,21.0,18.0,64.0,45.0,9.0,75,Satisfactory,25.3,57.0,4.7,140.0,830.1,0.0,Monsoon
+India,Jammu and Kashmir,Srinagar,"Khunmoh, Srinagar - JKPCC",2026-08-20 14:00:00,34.06313,74.96017,25.0,4.0,23.0,18.0,50.0,21.0,4.0,50,Good,25.6,58.0,4.3,195.0,835.4,0.0,Monsoon
+India,Jammu and Kashmir,Srinagar,"Rajbagh, Srinagar - JKPCC",2026-08-20 14:00:00,34.066206,74.81982,19.0,9.0,19.0,2.0,40.0,25.0,3.0,42,Good,27.1,55.0,7.4,225.0,842.6,0.0,Monsoon
+India,Jharkhand,Dhanbad,"Sardar Patel Nagar, Dhanbad - JSPCB",2026-08-20 14:00:00,23.80569,86.44268,12.0,4.0,101.0,30.0,61.0,39.0,9.0,121,Moderately Polluted,32.3,62.0,9.1,158.0,974.1,0.1,Monsoon
+India,Jharkhand,Jorapokhar,"Tata Stadium, Jorapokhar - JSPCB",2026-08-20 14:00:00,23.707909,86.41467,40.0,3.0,8.0,6.0,81.0,60.0,21.0,100,Satisfactory,32.7,59.0,8.4,161.0,980.5,0.2,Monsoon
+India,Karnataka,Belgaum,"Ramteerth Nagar, Belgaum - KSPCB",2026-08-20 14:00:00,15.888653,74.541751,3.0,2.0,30.0,19.0,28.0,22.0,23.0,38,Good,25.7,72.0,22.5,276.0,925.9,0.3,Monsoon
+India,Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",2026-08-20 14:00:00,12.951913,77.539784,36.0,3.0,27.0,21.0,49.0,26.0,25.0,49,Good,27.1,63.0,13.3,267.0,918.5,0.2,Monsoon
+India,Karnataka,Bengaluru,"City Railway Station, Bengaluru - KSPCB",2026-08-20 14:00:00,12.9756843,77.5660749,58.0,4.0,32.0,18.0,98.0,39.0,12.0,98,Satisfactory,27.1,63.0,13.3,267.0,912.7,0.2,Monsoon
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2026-08-20 14:00:00,13.029152,77.585901,24.0,2.0,17.0,5.0,27.0,16.0,25.0,31,Good,28.2,59.0,17.4,292.0,910.2,0.3,Monsoon
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2026-08-20 14:00:00,12.938539,77.5901,13.0,1.0,25.0,18.0,47.0,31.0,5.0,52,Satisfactory,27.1,63.0,13.3,267.0,911.1,0.2,Monsoon
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2026-08-20 14:00:00,12.920984,77.584908,12.0,1.0,10.0,42.0,86.0,67.0,24.0,123,Moderately Polluted,24.5,81.0,13.0,242.0,910.6,0.9,Monsoon
+India,Karnataka,Bengaluru,"Jigani, Bengaluru - KSPCB",2026-08-20 14:00:00,12.7816279,77.6299145,36.0,3.0,18.0,21.0,64.0,40.0,16.0,67,Satisfactory,22.9,92.0,14.8,274.0,909.7,1.2,Monsoon
+India,Karnataka,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",2026-08-20 14:00:00,13.003872,77.664217,65.0,3.0,26.0,23.0,65.0,57.0,11.0,95,Satisfactory,26.7,65.0,14.7,281.0,912.2,0.3,Monsoon
+India,Karnataka,Bengaluru,"Peenya, Bengaluru - CPCB",2026-08-20 14:00:00,13.0270199,77.494094,38.0,31.0,123.0,18.0,61.0,10.0,10.0,143,Moderately Polluted,29.6,52.0,20.9,291.0,912.8,0.1,Monsoon
+India,Karnataka,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",2026-08-20 14:00:00,13.0246342,77.5080115,25.0,3.0,24.0,24.0,61.0,36.0,5.0,61,Satisfactory,29.6,52.0,20.9,291.0,911.8,0.1,Monsoon
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2026-08-20 14:00:00,12.917348,77.622813,54.0,2.0,19.0,13.0,88.0,39.0,22.0,88,Satisfactory,25.2,71.0,16.6,266.0,913.8,0.3,Monsoon
+India,Karnataka,Chamarajanagar,"Urban, Chamarajanagar - KSPCB",2026-08-20 14:00:00,11.55358,76.55521,20.0,2.0,27.0,28.0,45.0,30.0,4.0,50,Good,25.6,75.0,15.7,250.0,914.6,0.0,Monsoon
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2026-08-20 14:00:00,13.428828,77.731418,22.0,1.0,3.0,19.0,46.0,16.0,12.0,46,Good,26.6,68.0,19.7,286.0,910.8,0.4,Monsoon
+India,Karnataka,Chikkamagaluru,"Kalyana Nagara, Chikkamagaluru - KSPCB",2026-08-20 14:00:00,13.328028,75.797056,26.0,3.0,23.0,18.0,35.0,29.0,2.0,48,Good,23.9,73.0,23.0,284.0,898.9,0.2,Monsoon
+India,Karnataka,Davanagere,"Devaraj Urs Badavane, Davanagere - KSPCB",2026-08-20 14:00:00,14.4758,75.9052,11.0,4.0,15.5,16.0,61.0,39.0,9.0,65,Satisfactory,29.3,62.0,20.9,277.0,944.7,0.1,Monsoon
+India,Karnataka,Gadag,"Panchal Nagar, Gadag - KSPCB",2026-08-20 14:00:00,15.411456,75.638133,46.0,3.0,22.0,17.0,104.0,91.0,31.0,203,Poor,30.2,50.0,22.8,282.0,935.1,0.4,Monsoon
+India,Karnataka,Hubballi,"Lingaraj Nagar, Hubballi - KSPCB",2026-08-20 14:00:00,15.3714823,75.1160168,16.0,2.0,11.0,25.0,53.0,39.0,2.0,65,Satisfactory,29.1,57.0,22.3,270.0,941.0,0.1,Monsoon
+India,Karnataka,Kalaburagi,"Lal Bahadur Shastri Nagar, Kalaburagi - KSPCB",2026-08-20 14:00:00,17.321993,76.822628,18.0,3.0,12.0,38.0,47.0,41.0,15.0,68,Satisfactory,30.4,53.0,19.9,297.0,956.2,0.0,Monsoon
+India,Karnataka,Kalaburagi,"Mahatma Basaveswar Colony, Kalaburgi - KSPCB",2026-08-20 14:00:00,17.336318,76.847397,36.0,2.0,13.0,14.0,33.0,23.0,3.0,38,Good,30.4,53.0,19.9,297.0,956.7,0.0,Monsoon
+India,Karnataka,Karwar,"KHB Colony, Karwar - KSPCB",2026-08-20 14:00:00,14.816666,74.141003,25.0,3.0,14.0,18.0,16.0,12.0,9.0,20,Good,29.0,72.0,22.8,288.0,1009.6,0.0,Monsoon
+India,Karnataka,Madikeri,"Stuart Hill, Madikeri - KSPCB",2026-08-20 14:00:00,12.415911,75.73505,11.0,1.0,2.0,2.0,18.0,14.0,7.0,23,Good,21.3,84.0,17.4,297.0,886.5,0.7,Monsoon
+India,Karnataka,Mangalore,"Kadri, Mangalore - KSPCB",2026-08-20 14:00:00,12.88925,74.853,25.0,2.0,3.0,35.0,45.0,36.0,9.0,60,Satisfactory,28.5,77.0,15.3,302.0,1003.5,0.0,Monsoon
+India,Karnataka,Mysuru,"Hebbal 1st Stage, Mysuru - KSPCB",2026-08-20 14:00:00,12.21041,76.37376,10.0,4.0,15.5,95.0,61.0,39.0,9.0,95,Satisfactory,29.1,58.0,17.8,267.0,929.8,0.0,Monsoon
+India,Karnataka,Ramanagara,"Vijay Nagar, Ramanagara - KSPCB",2026-08-20 14:00:00,12.733409,77.298051,36.0,4.0,15.5,23.0,39.0,14.0,17.0,39,Good,27.7,65.0,14.6,266.0,932.8,0.1,Monsoon
+India,Karnataka,Shivamogga,"Vinoba Nagara, Shivamogga - KSPCB",2026-08-20 14:00:00,13.94,75.555917,21.0,3.0,22.0,40.0,59.0,38.0,5.0,63,Satisfactory,28.0,65.0,22.0,275.0,945.5,0.2,Monsoon
+India,Karnataka,Vijayapura,"Ibrahimpur, Vijayapura - KSPCB",2026-08-20 14:00:00,16.802639,75.722694,20.0,4.0,11.0,16.0,43.0,27.0,3.0,45,Good,31.6,47.0,19.2,292.0,940.1,0.1,Monsoon
+India,Karnataka,Yadgir,"Collector Office, Yadgir - KSPCB",2026-08-20 14:00:00,16.7602,77.1428,13.0,0.0,4.0,28.0,41.0,13.0,14.0,41,Good,30.8,53.0,19.0,300.0,965.6,0.0,Monsoon
+India,Kerala,Eloor,"Udyogamandal, Eloor - Kerala PCB",2026-08-20 14:00:00,10.073232,76.302765,112.0,0.0,6.0,12.0,64.0,35.0,0.0,64,Satisfactory,28.8,77.0,16.2,287.0,1008.7,0.0,Monsoon
+India,Kerala,Kannur,"Thavakkara, Kannur - Kerala PCB",2026-08-20 14:00:00,11.875,75.3732,9.0,1.0,11.0,29.0,51.0,53.0,0.0,88,Satisfactory,29.1,73.0,19.7,294.0,1007.2,0.1,Monsoon
+India,Kerala,Kollam,"Polayathode, Kollam - Kerala PCB",2026-08-20 14:00:00,8.8787,76.6073,15.0,4.0,15.5,18.0,61.0,39.0,9.0,65,Satisfactory,28.3,81.0,20.0,286.0,1008.3,0.0,Monsoon
+India,Kerala,Thiruvananthapuram,"Kariavattom, Thiruvananthapuram - Kerala PCB",2026-08-20 14:00:00,8.5637,76.8865,22.0,0.0,6.0,31.0,62.0,45.0,7.0,75,Satisfactory,28.7,76.0,22.8,292.0,1006.1,0.1,Monsoon
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2026-08-20 14:00:00,8.5149093,76.9435879,12.0,1.0,3.0,13.0,31.0,21.0,17.0,35,Good,28.7,76.0,22.8,292.0,1008.6,0.1,Monsoon
+India,Kerala,Thrissur,"Corporation Ground, Thrissur - Kerala PCB",2026-08-20 14:00:00,10.5324,76.2159,24.0,0.0,9.0,31.0,52.0,52.0,0.0,87,Satisfactory,29.5,71.0,17.9,288.0,1008.6,0.0,Monsoon
+India,Ladakh,Leh,"Skara Yokma, Leh - LPCC",2026-08-20 14:00:00,34.147096,77.55709,185.0,4.0,15.5,18.0,20.0,9.0,9.0,20,Good,18.2,51.0,1.7,148.0,692.5,0.0,Monsoon
+India,Madhya Pradesh,Bhopal,"Idgah Hills, Bhopal - MPPCB",2026-08-20 14:00:00,23.264759,77.381568,23.0,3.0,17.0,15.0,128.0,44.0,5.0,119,Moderately Polluted,28.3,75.0,13.1,317.0,946.3,0.0,Monsoon
+India,Madhya Pradesh,Bhopal,"Paryavaran Parisar, Bhopal - MPPCB",2026-08-20 14:00:00,23.210494,77.425409,16.0,2.0,12.0,19.0,77.0,41.0,7.0,77,Satisfactory,28.0,76.0,12.5,320.0,949.7,0.0,Monsoon
+India,Madhya Pradesh,Bhopal,"T T Nagar, Bhopal - MPPCB",2026-08-20 14:00:00,23.233584,77.400574,31.0,6.0,16.0,22.0,83.0,43.0,23.0,83,Satisfactory,28.3,75.0,13.1,317.0,945.8,0.0,Monsoon
+India,Madhya Pradesh,Damoh,"Shrivastav Colony, Damoh - MPPCB",2026-08-20 14:00:00,23.81748678,79.446246,22.0,4.0,6.0,18.0,31.0,26.0,49.0,61,Satisfactory,27.3,82.0,18.5,318.0,960.9,0.9,Monsoon
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2026-08-20 14:00:00,22.9682591,76.064118,18.0,2.0,56.0,60.0,98.0,63.0,45.0,110,Moderately Polluted,28.3,66.0,14.8,280.0,944.2,0.1,Monsoon
+India,Madhya Pradesh,Gwalior,"City Center, Gwalior - MPPCB",2026-08-20 14:00:00,26.203442,78.193251,39.0,2.0,51.0,50.0,43.0,50.0,18.0,83,Satisfactory,29.7,82.0,9.0,307.0,978.6,0.0,Monsoon
+India,Madhya Pradesh,Gwalior,"Deen Dayal Nagar, Gwalior - MPPCB",2026-08-20 14:00:00,26.259242,78.216432,48.0,6.0,46.0,15.0,58.0,34.0,10.0,58,Satisfactory,30.3,78.0,9.0,308.0,980.3,0.0,Monsoon
+India,Madhya Pradesh,Gwalior,"Maharaj Bada, Gwalior - MPPCB",2026-08-20 14:00:00,26.200388,78.147714,51.0,3.0,20.0,32.0,39.0,27.0,6.0,45,Good,29.7,82.0,9.0,307.0,977.1,0.0,Monsoon
+India,Madhya Pradesh,Indore,"Airport Area, Indore - IMC",2026-08-20 14:00:00,22.7289,75.8076,32.0,0.0,24.0,4.0,61.0,39.0,12.0,65,Satisfactory,28.2,67.0,16.5,280.0,944.1,0.1,Monsoon
+India,Madhya Pradesh,Indore,"Chhoti Gwaltoli, Indore - MPPCB",2026-08-20 14:00:00,22.431,75.5213,28.0,6.0,56.0,18.0,102.0,53.0,16.0,101,Moderately Polluted,26.3,78.0,15.6,281.0,956.4,0.7,Monsoon
+India,Madhya Pradesh,Indore,"Regional Park, Indore - IMC",2026-08-20 14:00:00,22.678,75.8559,25.0,1.0,7.0,5.0,32.0,26.0,39.0,49,Good,27.9,67.0,15.8,282.0,944.5,0.0,Monsoon
+India,Madhya Pradesh,Indore,"Residency Area, Indore - IMC",2026-08-20 14:00:00,22.7084,75.8815,2.0,0.0,15.5,6.0,47.0,35.0,3.0,58,Satisfactory,27.9,67.0,15.8,282.0,944.9,0.0,Monsoon
+India,Madhya Pradesh,Jabalpur,"Govindh Bhavan Colony, Jabalpur - JMC",2026-08-20 14:00:00,23.163174,79.973061,38.0,10.0,20.0,22.0,61.0,33.0,7.0,61,Satisfactory,27.4,81.0,17.5,297.0,956.6,0.2,Monsoon
+India,Madhya Pradesh,Jabalpur,"Marhatal, Jabalpur - MPPCB",2026-08-20 14:00:00,23.168606,79.932247,59.0,5.0,44.0,16.0,61.0,52.0,12.0,87,Satisfactory,27.3,81.0,16.1,292.0,958.4,0.0,Monsoon
+India,Madhya Pradesh,Jabalpur,"Suhagi, Jabalpur - JMC",2026-08-20 14:00:00,23.218135,79.95777,35.0,5.0,40.0,28.0,49.0,51.0,6.0,85,Satisfactory,27.2,84.0,14.9,289.0,959.5,0.3,Monsoon
+India,Madhya Pradesh,Katni,"Gole Bazar, Katni - MPPCB",2026-08-20 14:00:00,23.50016,80.23284,33.0,2.0,13.0,17.0,37.0,28.0,23.0,47,Good,27.3,85.0,11.8,286.0,959.1,0.0,Monsoon
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2026-08-20 14:00:00,23.10844,77.511428,23.0,3.0,33.0,28.0,85.0,61.0,6.0,103,Moderately Polluted,28.5,73.0,12.8,310.0,955.5,0.0,Monsoon
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2026-08-20 14:00:00,22.624758,75.675238,30.0,7.0,15.0,24.0,116.0,104.0,35.0,247,Poor,27.9,65.0,17.2,283.0,939.2,0.0,Monsoon
+India,Madhya Pradesh,Ratlam,"Shasthri Nagar, Ratlam - IPCA Lab",2026-08-20 14:00:00,23.331731,75.045981,25.0,4.0,42.0,18.0,46.0,35.0,12.0,58,Satisfactory,28.4,65.0,14.9,271.0,952.3,0.0,Monsoon
+India,Madhya Pradesh,Sagar,"Civil Lines, Sagar - MPPCB",2026-08-20 14:00:00,23.838586,78.759431,23.0,2.0,14.0,36.0,31.0,22.0,5.0,37,Good,25.6,93.0,16.6,311.0,942.4,0.5,Monsoon
+India,Madhya Pradesh,Satna,"Bandhavgar Colony, Satna - Birla Cement",2026-08-20 14:00:00,24.58434363,80.8549414,20.0,4.0,13.0,25.0,70.0,50.0,18.0,83,Satisfactory,30.2,72.0,5.8,356.0,964.8,0.1,Monsoon
+India,Madhya Pradesh,Singrauli,"Suryakiran Bhawan NCL, Singrauli - MPPCB",2026-08-20 14:00:00,24.10897,82.64558,36.0,4.0,15.5,14.0,61.0,39.0,9.0,65,Satisfactory,31.4,64.0,11.3,181.0,967.2,0.0,Monsoon
+India,Madhya Pradesh,Ujjain,"Mahashweta Nagar, Ujjain - MPPCB",2026-08-20 14:00:00,23.1633321,75.800225,26.0,8.0,8.0,40.0,64.0,44.0,3.0,73,Satisfactory,28.7,64.0,14.5,276.0,951.0,0.1,Monsoon
+India,Maharashtra,Ahmednagar,"Tarakpur, Ahmednagar - MPCB",2026-08-20 14:00:00,19.10122,74.73339,6.0,1.0,8.0,22.0,37.0,23.0,10.0,38,Good,28.9,58.0,18.4,291.0,936.8,0.0,Monsoon
+India,Maharashtra,Akola,"Ramdaspeth, Akola - MPCB",2026-08-20 14:00:00,20.719516,77.000253,11.0,8.0,19.0,10.0,41.0,32.0,7.0,53,Satisfactory,29.8,62.0,21.1,293.0,974.1,0.0,Monsoon
+India,Maharashtra,Ambernath,"Chinchpada, Ambernath - MPCB",2026-08-20 14:00:00,19.215784,73.199781,10.0,4.0,13.0,7.0,77.0,32.0,26.0,77,Satisfactory,30.5,64.0,15.5,273.0,1003.3,0.0,Monsoon
+India,Maharashtra,Amravati,"Shivneri Colony, Amravati - MPCB",2026-08-20 14:00:00,20.9402359,77.7895248,10.0,3.0,7.0,11.0,53.0,34.0,11.0,57,Satisfactory,29.6,63.0,21.8,285.0,965.0,0.1,Monsoon
+India,Maharashtra,Amravati,"Shri Shivaji Science College, Amravati - MPCB",2026-08-20 14:00:00,20.939198,77.765701,21.0,2.0,5.0,14.0,57.0,32.0,3.0,57,Satisfactory,29.6,63.0,21.8,285.0,966.7,0.1,Monsoon
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2026-08-20 14:00:00,19.8389439,75.244448,30.0,7.0,10.0,12.0,49.0,50.0,24.0,83,Satisfactory,28.8,62.0,21.1,281.0,948.8,0.0,Monsoon
+India,Maharashtra,Aurangabad,"Rachnakar Colony, Aurangabad - MPCB",2026-08-20 14:00:00,19.863756,75.321188,23.0,1.0,15.0,16.0,59.0,50.0,5.0,83,Satisfactory,28.6,62.0,20.2,282.0,944.9,0.0,Monsoon
+India,Maharashtra,Badlapur,"Katrap, Badlapur - MPCB",2026-08-20 14:00:00,19.16485,73.23409,33.0,8.0,17.0,7.0,24.0,19.0,9.0,32,Good,30.1,66.0,15.7,275.0,1004.9,0.1,Monsoon
+India,Maharashtra,Beed,"Bir, Beed - MPCB",2026-08-20 14:00:00,18.988474,75.753873,16.0,2.0,12.0,13.0,43.0,24.0,6.0,43,Good,30.2,56.0,20.2,293.0,951.0,0.1,Monsoon
+India,Maharashtra,Belapur,"CBD Belapur, Belapur - MPCB",2026-08-20 14:00:00,19.0243902,73.0406721,20.0,3.0,20.0,9.0,51.0,35.0,9.0,58,Satisfactory,30.3,65.0,15.0,267.0,1006.7,0.0,Monsoon
+India,Maharashtra,Bhiwandi,"Gokul Nagar, Bhiwandi - MPCB",2026-08-20 14:00:00,19.309073,73.057223,17.0,10.0,6.0,30.0,37.0,32.0,3.0,53,Satisfactory,30.5,65.0,16.8,272.0,1007.0,0.1,Monsoon
+India,Maharashtra,Boisar,"Khaira, Boisar - MPCB",2026-08-20 14:00:00,19.786089,72.757971,29.0,4.0,15.5,7.0,61.0,39.0,9.0,65,Satisfactory,29.4,73.0,19.6,271.0,1007.3,0.0,Monsoon
+India,Maharashtra,Chandrapur,"Chauhan Colony, Chandrapur - MPCB",2026-08-20 14:00:00,19.9629,79.298714,25.0,1.0,13.0,8.0,70.0,55.0,11.0,92,Satisfactory,31.5,58.0,17.0,283.0,982.5,0.1,Monsoon
+India,Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",2026-08-20 14:00:00,19.9775302,79.2337086,40.0,4.0,15.5,14.0,61.0,39.0,5.0,65,Satisfactory,31.6,58.0,18.2,286.0,982.8,0.3,Monsoon
+India,Maharashtra,Dhule,"Deopur, Dhule - MPCB",2026-08-20 14:00:00,20.918946,74.776388,1.0,1.0,7.0,11.0,57.0,25.0,3.0,57,Satisfactory,30.6,57.0,21.5,282.0,977.4,0.0,Monsoon
+India,Maharashtra,Dombivli,"Kalu Nagar, Dombivli - MPCB",2026-08-20 14:00:00,19.2268427,73.0788456,14.0,4.0,12.0,35.0,16.0,8.0,9.0,35,Good,30.7,64.0,15.7,273.0,1006.6,0.0,Monsoon
+India,Maharashtra,Hingoli,"Ashta Vinayak Nagar, Hingoli - MPCB",2026-08-20 14:00:00,19.710842,77.151824,12.0,2.0,11.0,14.0,117.0,31.0,4.0,111,Moderately Polluted,29.3,61.0,20.2,299.0,956.0,0.1,Monsoon
+India,Maharashtra,Jalgaon,"Prabhat Colony, Jalgaon - MPCB",2026-08-20 14:00:00,21.001264,75.565602,19.0,4.0,15.5,17.0,49.0,32.0,3.0,53,Satisfactory,30.3,60.0,18.8,297.0,980.1,0.0,Monsoon
+India,Maharashtra,Jalna,"Old MIDC, Jalna - MPCB",2026-08-20 14:00:00,19.854616,75.905894,25.0,4.0,18.0,35.0,38.0,27.0,10.0,45,Good,29.4,60.0,22.7,291.0,950.4,0.2,Monsoon
+India,Maharashtra,Kalyan,"Khadakpada, Kalyan - MPCB",2026-08-20 14:00:00,19.25292,73.142019,25.0,1.0,37.0,8.0,82.0,61.0,9.0,103,Moderately Polluted,30.5,64.0,15.5,273.0,1005.9,0.0,Monsoon
+India,Maharashtra,Kalyan,"Pimpleshwar Mandir, Kalyan - MPCB",2026-08-20 14:00:00,19.192056,72.9585188,25.0,4.0,15.5,18.0,48.0,38.0,9.0,63,Satisfactory,30.3,65.0,14.0,278.0,1006.0,0.0,Monsoon
+India,Maharashtra,Kolhapur,"Shivaji University, Kolhapur - MPCB",2026-08-20 14:00:00,16.6870449,74.2505872,19.0,3.0,12.0,14.0,38.0,34.0,1.0,57,Satisfactory,26.7,71.0,21.2,277.0,945.6,0.3,Monsoon
+India,Maharashtra,Kolhapur,"Sinchan Bhavan, Kolhapur - MPCB",2026-08-20 14:00:00,16.7143745,74.2426398,12.0,1.0,5.0,11.0,29.0,19.0,9.0,32,Good,26.7,71.0,21.2,277.0,947.1,0.3,Monsoon
+India,Maharashtra,Latur,"Sawe Wadi, Latur - MPCB",2026-08-20 14:00:00,18.39963,76.57452,20.0,4.0,12.0,19.0,44.0,35.0,5.0,58,Satisfactory,29.2,58.0,20.2,292.0,938.6,0.1,Monsoon
+India,Maharashtra,Mahad,"Kamble Tarf Birwadi, Mahad - MPCB",2026-08-20 14:00:00,18.1023399,73.4783687,32.0,8.0,8.0,12.0,52.0,26.0,8.0,52,Satisfactory,30.3,70.0,12.7,293.0,1007.0,0.0,Monsoon
+India,Maharashtra,Malegaon,"Mahesh Nagar, Malegaon - MPCB",2026-08-20 14:00:00,20.555712,74.529236,6.0,4.0,15.5,17.0,50.0,39.0,3.0,65,Satisfactory,29.6,59.0,21.2,276.0,959.6,0.0,Monsoon
+India,Maharashtra,Mira-Bhayandar,"Bhayandar West, Mira-Bhayandar - MPCB",2026-08-20 14:00:00,19.296481,72.840923,13.0,3.0,6.0,5.0,36.0,28.0,9.0,47,Good,29.9,71.0,17.6,270.0,1008.1,0.0,Monsoon
+India,Maharashtra,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",2026-08-20 14:00:00,19.053536,72.84643,27.0,4.0,15.5,9.0,61.0,39.0,9.0,65,Satisfactory,29.7,70.0,15.6,277.0,1008.0,0.0,Monsoon
+India,Maharashtra,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",2026-08-20 14:00:00,19.065931,72.862131,20.0,4.0,15.5,17.0,61.0,39.0,9.0,65,Satisfactory,29.7,70.0,15.6,277.0,1007.9,0.0,Monsoon
+India,Maharashtra,Mumbai,"Borivali East, Mumbai - IITM",2026-08-20 14:00:00,19.23241,72.86895,19.0,3.0,13.0,20.0,40.0,32.0,9.0,53,Satisfactory,29.8,69.0,15.7,273.0,1005.0,0.0,Monsoon
+India,Maharashtra,Mumbai,"Borivali East, Mumbai - MPCB",2026-08-20 14:00:00,19.2243333,72.8658113,9.0,2.0,10.0,18.0,22.0,11.0,22.0,28,Good,29.8,69.0,15.7,273.0,1005.5,0.0,Monsoon
+India,Maharashtra,Mumbai,"Byculla, Mumbai - BMC",2026-08-20 14:00:00,18.9767,72.838,18.0,2.0,10.0,6.0,27.0,16.0,9.0,27,Good,29.5,71.0,17.5,274.0,1006.7,0.0,Monsoon
+India,Maharashtra,Mumbai,"Chakala-Andheri East, Mumbai - IITM",2026-08-20 14:00:00,19.11074,72.86084,21.0,2.0,6.0,8.0,32.0,20.0,3.0,33,Good,29.7,70.0,15.6,277.0,1006.2,0.0,Monsoon
+India,Maharashtra,Mumbai,"Chembur, Mumbai - MPCB",2026-08-20 14:00:00,19.0364585,72.8954371,34.0,19.0,12.0,18.0,43.0,15.0,1.0,43,Good,29.5,71.0,17.5,274.0,1006.9,0.0,Monsoon
+India,Maharashtra,Mumbai,"Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",2026-08-20 14:00:00,19.10078,72.87462,25.0,1.0,13.0,18.0,36.0,31.0,7.0,52,Satisfactory,29.7,70.0,15.6,277.0,1007.7,0.0,Monsoon
+India,Maharashtra,Mumbai,"Deonar, Mumbai - IITM",2026-08-20 14:00:00,19.04946,72.923,28.0,7.0,7.0,13.0,41.0,20.0,3.0,41,Good,30.7,64.0,13.9,274.0,1006.9,0.0,Monsoon
+India,Maharashtra,Mumbai,"Ghatkopar, Mumbai - BMC",2026-08-20 14:00:00,19.083694,72.920967,22.0,5.0,7.0,5.0,40.0,24.0,2.0,40,Good,30.7,64.0,13.9,274.0,1007.6,0.0,Monsoon
+India,Maharashtra,Mumbai,"Kandivali West, Mumbai - BMC",2026-08-20 14:00:00,19.215859,72.831718,13.0,4.0,14.0,6.0,18.0,17.0,9.0,28,Good,29.2,74.0,16.9,271.0,1007.7,0.0,Monsoon
+India,Maharashtra,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",2026-08-20 14:00:00,19.0632143,72.8456324,33.0,5.0,5.0,11.0,59.0,18.0,3.0,59,Satisfactory,29.7,70.0,15.6,277.0,1007.5,0.0,Monsoon
+India,Maharashtra,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",2026-08-20 14:00:00,19.1653323,72.922099,38.0,1.0,9.0,15.0,42.0,18.0,8.0,42,Good,30.3,65.0,14.0,278.0,1000.9,0.0,Monsoon
+India,Maharashtra,Mumbai,"Kurla, Mumbai - MPCB",2026-08-20 14:00:00,19.0863,72.8888,25.0,2.0,9.0,28.0,42.0,36.0,29.0,60,Satisfactory,29.7,70.0,15.6,277.0,1006.6,0.0,Monsoon
+India,Maharashtra,Mumbai,"Malad West, Mumbai - IITM",2026-08-20 14:00:00,19.19709,72.82204,27.0,3.0,13.0,9.0,30.0,11.0,6.0,30,Good,29.2,74.0,16.9,271.0,1007.6,0.0,Monsoon
+India,Maharashtra,Mumbai,"Mazgaon, Mumbai - IITM",2026-08-20 14:00:00,18.96702,72.84214,64.0,3.0,38.0,13.0,46.0,20.0,8.0,48,Good,29.4,71.0,17.5,274.0,1005.5,0.0,Monsoon
+India,Maharashtra,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",2026-08-20 14:00:00,19.1878657,72.8304069,15.0,4.0,15.5,18.0,61.0,39.0,9.0,65,Satisfactory,29.4,71.0,15.2,276.0,1008.4,0.0,Monsoon
+India,Maharashtra,Mumbai,"Mulund West, Mumbai - MPCB",2026-08-20 14:00:00,19.175,72.9419,25.0,4.0,13.0,18.0,61.0,14.0,9.0,61,Satisfactory,30.3,65.0,14.0,278.0,1004.9,0.0,Monsoon
+India,Maharashtra,Mumbai,"Navy Nagar-Colaba, Mumbai - IITM",2026-08-20 14:00:00,18.897756,72.81332,21.0,2.0,40.0,23.0,54.0,23.0,6.0,54,Satisfactory,28.5,77.0,21.3,282.0,1006.7,0.0,Monsoon
+India,Maharashtra,Mumbai,"Sewri, Mumbai - BMC",2026-08-20 14:00:00,19.000084,72.85673,25.0,3.0,15.5,18.0,33.0,17.0,9.0,33,Good,29.5,71.0,17.5,274.0,1007.8,0.0,Monsoon
+India,Maharashtra,Mumbai,"Shivaji Nagar, Mumbai - BMC",2026-08-20 14:00:00,19.060498,72.923356,9.0,4.0,15.5,12.0,61.0,39.0,9.0,65,Satisfactory,30.7,64.0,13.9,274.0,1007.4,0.0,Monsoon
+India,Maharashtra,Mumbai,"Siddharth Nagar-Worli, Mumbai - IITM",2026-08-20 14:00:00,19.000083,72.813993,18.0,1.0,11.0,12.0,35.0,12.0,9.0,35,Good,29.5,71.0,17.5,274.0,1006.2,0.0,Monsoon
+India,Maharashtra,Mumbai,"Sion, Mumbai - MPCB",2026-08-20 14:00:00,19.047,72.8746,18.0,1.0,50.0,18.0,12.0,9.0,5.0,62,Satisfactory,29.5,71.0,17.5,274.0,1008.0,0.0,Monsoon
+India,Maharashtra,Mumbai,"Worli, Mumbai - MPCB",2026-08-20 14:00:00,18.9936162,72.8128113,40.0,1.0,7.0,6.0,66.0,29.0,9.0,66,Satisfactory,29.6,71.0,17.5,274.0,1007.9,0.0,Monsoon
+India,Maharashtra,Nagpur,"Ambazari, Nagpur - MPCB",2026-08-20 14:00:00,21.121801,79.04952,12.0,2.0,15.0,15.0,60.0,40.0,9.0,67,Satisfactory,31.1,58.0,15.4,287.0,968.0,0.2,Monsoon
+India,Maharashtra,Nagpur,"Mahal, Nagpur - MPCB",2026-08-20 14:00:00,21.14472,79.107595,22.0,3.0,12.0,9.0,62.0,48.0,6.0,80,Satisfactory,31.3,57.0,14.2,285.0,969.7,0.2,Monsoon
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2026-08-20 14:00:00,21.152875,79.0517531,21.0,5.0,16.0,10.0,44.0,36.0,5.0,60,Satisfactory,31.1,58.0,15.4,287.0,968.8,0.2,Monsoon
+India,Maharashtra,Nagpur,"Ram Nagar, Nagpur - MPCB",2026-08-20 14:00:00,21.143383,79.048912,7.0,1.0,8.0,23.0,58.0,46.0,4.0,77,Satisfactory,31.1,58.0,15.4,287.0,966.4,0.2,Monsoon
+India,Maharashtra,Nanded,"Sneh Nagar, Nanded - MPCB",2026-08-20 14:00:00,19.173852,77.296291,23.0,4.0,11.0,23.0,47.0,37.0,12.0,62,Satisfactory,30.1,60.0,18.8,297.0,965.1,0.2,Monsoon
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2026-08-20 14:00:00,20.0073285,73.7762427,27.0,3.0,5.0,20.0,31.0,23.0,6.0,38,Good,27.4,67.0,22.3,277.0,944.4,0.1,Monsoon
+India,Maharashtra,Nashik,"Hirawadi, Nashik - MPCB",2026-08-20 14:00:00,20.021503,73.813844,28.0,3.0,2.0,18.0,37.0,21.0,28.0,37,Good,27.4,67.0,22.3,277.0,943.4,0.1,Monsoon
+India,Maharashtra,Nashik,"MIDC Ambad, Nashik - MPCB",2026-08-20 14:00:00,19.95022,73.73148,22.0,2.0,5.0,15.0,45.0,28.0,3.0,47,Good,27.5,67.0,22.9,275.0,935.8,0.0,Monsoon
+India,Maharashtra,Nashik,"Pandav Nagari, Nashik - MPCB",2026-08-20 14:00:00,19.9591346,73.7788008,13.0,1.0,4.0,15.0,26.0,20.0,5.0,33,Good,27.4,67.0,22.3,277.0,941.6,0.1,Monsoon
+India,Maharashtra,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",2026-08-20 14:00:00,19.090337,73.014232,24.0,7.0,8.0,4.0,46.0,21.0,1.0,46,Good,30.8,62.0,13.7,270.0,1007.6,0.0,Monsoon
+India,Maharashtra,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",2026-08-20 14:00:00,19.1135051,73.008978,69.0,1.0,43.0,9.0,62.0,24.0,15.0,62,Satisfactory,30.8,62.0,13.7,270.0,1007.4,0.0,Monsoon
+India,Maharashtra,Navi Mumbai,"Nerul, Navi Mumbai - MPCB",2026-08-20 14:00:00,19.008751,73.01662,25.0,1.0,6.0,18.0,61.0,24.0,9.0,61,Satisfactory,30.3,65.0,15.0,267.0,1007.6,0.0,Monsoon
+India,Maharashtra,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",2026-08-20 14:00:00,19.0575752,73.0151367,14.0,13.0,5.0,9.0,38.0,19.0,11.0,38,Good,30.8,62.0,13.7,270.0,1007.6,0.0,Monsoon
+India,Maharashtra,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",2026-08-20 14:00:00,19.02579,73.10297,15.0,7.0,8.0,24.0,33.0,29.0,9.0,48,Good,30.3,65.0,15.0,267.0,1007.8,0.0,Monsoon
+India,Maharashtra,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",2026-08-20 14:00:00,19.063,73.1209,38.0,5.0,10.0,10.0,45.0,34.0,4.0,57,Satisfactory,30.0,65.0,14.8,271.0,1007.1,0.1,Monsoon
+India,Maharashtra,Parbhani,"Masoom Colony, Parbhani - MPCB",2026-08-20 14:00:00,19.265594,76.761463,13.0,0.0,7.0,22.0,34.0,24.0,2.0,40,Good,30.1,58.0,18.9,289.0,959.7,0.4,Monsoon
+India,Maharashtra,Pimpri-Chinchwad,"Bhosari, Pune - IITM",2026-08-20 14:00:00,18.640051,73.848956,39.0,4.0,26.0,8.0,89.0,27.0,9.0,89,Satisfactory,27.4,68.0,21.3,282.0,943.2,0.0,Monsoon
+India,Maharashtra,Pimpri-Chinchwad,"Gavalinagar, Pimpri Chinchwad - MPCB",2026-08-20 14:00:00,18.63673,73.82487,11.0,2.0,11.0,7.0,45.0,34.0,1.0,57,Satisfactory,27.4,68.0,21.3,282.0,944.7,0.0,Monsoon
+India,Maharashtra,Pimpri-Chinchwad,"Park Street Wakad, Pimpri Chinchwad - MPCB",2026-08-20 14:00:00,18.59051,73.77946,22.0,4.0,15.5,7.0,61.0,39.0,9.0,65,Satisfactory,27.3,69.0,19.7,279.0,946.9,0.0,Monsoon
+India,Maharashtra,Pimpri-Chinchwad,"Savta Mali Nagar, Pimpri-Chinchwad - IITM",2026-08-20 14:00:00,18.614767,73.799516,39.0,4.0,19.0,4.0,78.0,31.0,9.0,78,Satisfactory,27.3,69.0,19.7,279.0,947.3,0.0,Monsoon
+India,Maharashtra,Pimpri-Chinchwad,"Thergaon, Pimpri Chinchwad - MPCB",2026-08-20 14:00:00,18.616318,73.765797,25.0,3.0,8.0,11.0,56.0,27.0,2.0,56,Satisfactory,27.3,69.0,19.7,279.0,945.6,0.0,Monsoon
+India,Maharashtra,Pimpri-Chinchwad,"Transport Nagar-Nigdi, Pune - IITM",2026-08-20 14:00:00,18.664282,73.763966,59.0,4.0,38.0,8.0,68.0,32.0,9.0,68,Satisfactory,27.4,69.0,20.9,281.0,940.7,0.0,Monsoon
+India,Maharashtra,Pune,"Dhankawadi, Pune - IITM",2026-08-20 14:00:00,18.459883,73.852193,54.0,4.0,15.0,5.0,58.0,31.0,9.0,58,Satisfactory,26.4,70.0,18.8,279.0,937.0,0.1,Monsoon
+India,Maharashtra,Pune,"Hadapsar, Pune - IITM",2026-08-20 14:00:00,18.501793,73.927532,73.0,4.0,9.0,8.0,76.0,50.0,9.0,83,Satisfactory,27.7,67.0,19.3,275.0,945.9,0.0,Monsoon
+India,Maharashtra,Pune,"Katraj Dairy, Pune - MPCB",2026-08-20 14:00:00,18.45445,73.854155,40.0,4.0,15.5,10.0,61.0,39.0,9.0,65,Satisfactory,26.4,70.0,18.8,279.0,935.5,0.1,Monsoon
+India,Maharashtra,Pune,"Mhada Colony, Pune - IITM",2026-08-20 14:00:00,18.57304,73.927715,2.0,4.0,24.0,10.0,86.0,45.0,9.0,86,Satisfactory,28.2,64.0,20.5,278.0,944.8,0.1,Monsoon
+India,Maharashtra,Pune,"Panchawati_Pashan, Pune - IITM",2026-08-20 14:00:00,18.536457,73.805454,22.0,4.0,8.0,6.0,61.0,34.0,9.0,61,Satisfactory,27.1,70.0,19.1,279.0,944.4,0.0,Monsoon
+India,Maharashtra,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",2026-08-20 14:00:00,18.530085,73.849598,80.0,4.0,17.0,8.0,81.0,29.0,16.0,81,Satisfactory,27.0,69.0,18.4,276.0,947.2,0.0,Monsoon
+India,Maharashtra,Pune,"Savitribai Phule Pune University, Pune - MPCB",2026-08-20 14:00:00,18.547056,73.826908,31.0,1.0,8.0,13.0,43.0,21.0,4.0,43,Good,27.0,69.0,18.4,276.0,944.6,0.0,Monsoon
+India,Maharashtra,Sangli,"Vijay Nagar, Sangli - MPCB",2026-08-20 14:00:00,16.5038,74.3623,19.0,2.0,6.0,16.0,33.0,26.0,5.0,43,Good,27.7,67.0,24.9,279.0,946.0,0.1,Monsoon
+India,Maharashtra,Satara,"Koyana Nagar, Satara - MPCB",2026-08-20 14:00:00,17.696651,74.003387,20.0,1.0,6.0,17.0,73.0,42.0,4.0,73,Satisfactory,26.4,73.0,18.4,272.0,935.5,0.1,Monsoon
+India,Maharashtra,Solapur,"Dnyaneshwar Nagar, Solapur - MPCB",2026-08-20 14:00:00,17.6336264,75.9132495,14.0,7.0,9.0,7.0,42.0,26.0,1.0,43,Good,31.2,49.0,19.2,299.0,953.3,0.0,Monsoon
+India,Maharashtra,Solapur,"Ratandeep Housing Society, Solapur - MPCB",2026-08-20 14:00:00,17.65439,75.90649,21.0,4.0,20.0,20.0,61.0,52.0,9.0,87,Satisfactory,30.7,51.0,18.3,299.0,954.5,0.0,Monsoon
+India,Maharashtra,Thane,"Upvan Fort, Thane - MPCB",2026-08-20 14:00:00,19.222279,72.957979,11.0,5.0,20.0,14.0,29.0,17.0,2.0,29,Good,30.3,66.0,15.9,273.0,1002.3,0.0,Monsoon
+India,Maharashtra,Ulhasnagar,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",2026-08-20 14:00:00,19.235581,73.159121,13.0,2.0,2.0,10.0,61.0,39.0,4.0,65,Satisfactory,30.5,64.0,15.5,273.0,1005.8,0.0,Monsoon
+India,Maharashtra,Ulhasnagar,"Vithalwadi, Ulhasnagar - MPCB",2026-08-20 14:00:00,19.2307571,73.155192,18.0,11.0,5.0,12.0,38.0,19.0,10.0,38,Good,30.5,64.0,15.5,273.0,1006.5,0.0,Monsoon
+India,Maharashtra,Virar,"Bolinj, Virar - MPCB",2026-08-20 14:00:00,19.445821,72.7988231,10.0,7.0,17.0,8.0,29.0,15.0,3.0,29,Good,29.9,70.0,20.0,273.0,1007.7,0.0,Monsoon
+India,Meghalaya,Byrnihat,"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",2026-08-20 14:00:00,26.079047,91.875185,25.0,0.0,2.0,18.0,61.0,39.0,5.0,65,Satisfactory,32.6,64.0,5.8,351.0,990.8,0.1,Monsoon
+India,Meghalaya,Shillong,"JN Stadium, Shillong - Meghalaya PCB",2026-08-20 14:00:00,25.5803419,91.8942571,15.0,4.0,4.0,62.0,61.0,14.0,29.0,62,Satisfactory,24.3,80.0,1.2,309.0,856.9,0.2,Monsoon
+India,Meghalaya,Shillong,"Lumpyngngad, Shillong - Meghalaya PCB",2026-08-20 14:00:00,25.5586,91.8985,24.0,0.0,0.0,17.0,61.0,39.0,11.0,65,Satisfactory,20.8,99.0,1.3,326.0,839.5,0.8,Monsoon
+India,Mizoram,Aizawl,"Sikulpuikawn, Aizawl - Mizoram PCB",2026-08-20 14:00:00,23.7176342,92.7192841,3.0,0.0,1.0,0.0,16.0,39.0,14.0,65,Satisfactory,25.4,74.0,2.9,292.0,883.2,0.0,Monsoon
+India,Nagaland,Kohima,"PWD Junction, Kohima - NPCB",2026-08-20 14:00:00,25.6635413,94.0989878,3.0,1.0,4.0,18.0,11.0,11.0,62.0,78,Satisfactory,24.8,75.0,6.5,5.0,851.4,0.1,Monsoon
+India,Odisha,Angul,"Hakimapada, Angul - OSPCB",2026-08-20 14:00:00,20.832874,85.104082,40.0,8.0,5.0,62.0,42.0,25.0,6.0,62,Satisfactory,32.0,67.0,12.3,265.0,987.1,0.1,Monsoon
+India,Odisha,Balasore,"Kalidaspur, Balasore - OSPCB",2026-08-20 14:00:00,21.51161,86.89088,39.0,4.0,8.0,51.0,57.0,38.0,4.0,63,Satisfactory,32.4,69.0,14.2,172.0,998.9,0.1,Monsoon
+India,Odisha,Barbil,"Forest Office, Barbil - OSPCB",2026-08-20 14:00:00,22.1166054,85.3945546,28.0,2.0,3.0,22.0,52.0,47.0,12.0,78,Satisfactory,28.1,77.0,11.8,237.0,951.3,0.6,Monsoon
+India,Odisha,Baripada,"Meher Colony, Baripada - OSPCB",2026-08-20 14:00:00,21.941841,86.728318,22.0,3.0,11.0,42.0,65.0,47.0,7.0,78,Satisfactory,33.6,58.0,10.3,184.0,994.9,0.1,Monsoon
+India,Odisha,Bhubaneswar,"Lingraj Mandir, Bhubaneswar - OSPCB",2026-08-20 14:00:00,20.24079,85.836784,39.0,4.0,19.0,16.0,74.0,52.0,9.0,87,Satisfactory,32.8,65.0,8.9,256.0,999.3,0.4,Monsoon
+India,Odisha,Bhubaneswar,"Patia, Bhubaneswar - OSPCB",2026-08-20 14:00:00,20.34652,85.8163,29.0,6.0,16.0,34.0,51.0,29.0,8.0,51,Satisfactory,32.9,63.0,8.6,260.0,996.1,0.0,Monsoon
+India,Odisha,Bileipada,"Tata Township, Bileipada - OSPCB",2026-08-20 14:00:00,22.06156703,85.47409613,35.0,5.0,14.0,17.0,73.0,29.0,8.0,73,Satisfactory,29.2,70.0,11.1,247.0,952.7,0.2,Monsoon
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2026-08-20 14:00:00,21.8004996,83.8396977,30.0,4.0,34.0,43.0,20.0,15.0,18.0,43,Good,29.4,75.0,11.5,247.0,978.9,0.1,Monsoon
+India,Odisha,Byasanagar,"Ferro Chrome Colony, Byasanagar - OSPCB",2026-08-20 14:00:00,20.94185,86.1151,41.0,1.0,9.0,42.0,61.0,36.0,9.0,61,Satisfactory,33.1,64.0,11.3,263.0,997.4,0.0,Monsoon
+India,Odisha,Cuttack,"CDA Area, Cuttack - OSPCB",2026-08-20 14:00:00,20.48891,85.84768,27.0,12.0,18.0,35.0,54.0,36.0,10.0,60,Satisfactory,33.3,61.0,8.2,261.0,998.3,0.0,Monsoon
+India,Odisha,Keonjhar,"Jagamohanpur, Keonjhar - OSPCB",2026-08-20 14:00:00,21.6439,85.599355,38.0,2.0,13.0,14.0,35.0,26.0,15.0,43,Good,29.8,71.0,12.3,243.0,951.7,0.1,Monsoon
+India,Odisha,Rairangpur,"Divisional Forest Office, Rairangpur - OSPCB",2026-08-20 14:00:00,22.265816,86.174829,13.0,3.0,6.0,8.0,47.0,25.0,12.0,47,Good,31.7,62.0,11.4,205.0,972.4,0.6,Monsoon
+India,Odisha,Rourkela,"Fertilizer Township, Rourkela - OSPCB",2026-08-20 14:00:00,22.18972222,84.86277778,25.0,4.0,11.0,18.0,35.0,33.0,12.0,55,Satisfactory,30.9,70.0,6.1,251.0,978.8,0.1,Monsoon
+India,Odisha,Rourkela,"Raghunathpali, Rourkela - OSPCB",2026-08-20 14:00:00,22.220833,84.809444,25.0,1.0,15.0,7.0,36.0,21.0,5.0,36,Good,30.5,71.0,7.5,253.0,981.3,0.0,Monsoon
+India,Odisha,Rourkela,"Sector-2, Rourkela - OSPCB",2026-08-20 14:00:00,22.245,84.88111111,13.0,4.0,11.0,18.0,32.0,11.0,9.0,32,Good,30.5,72.0,6.9,256.0,977.7,0.1,Monsoon
+India,Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",2026-08-20 14:00:00,20.9360711,85.1707021,24.0,6.0,74.0,17.0,80.0,60.0,33.0,100,Satisfactory,32.7,63.0,9.7,274.0,989.9,0.0,Monsoon
+India,Odisha,Tensa,"Barsua Iron Ore Mines, Tensa - OSPCB",2026-08-20 14:00:00,21.869985,85.167016,24.0,4.0,15.5,46.0,24.0,9.0,28.0,46,Good,26.6,78.0,9.7,242.0,916.4,0.0,Monsoon
+India,Puducherry,Puducherry,"Jawahar Nagar, Puducherry - PPCC",2026-08-20 14:00:00,11.9309,79.8027,24.0,4.0,15.5,29.0,61.0,39.0,9.0,65,Satisfactory,32.8,64.0,6.3,193.0,1004.8,0.0,Monsoon
+India,Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",2026-08-20 14:00:00,31.62,74.876512,39.0,5.0,11.0,42.0,62.0,60.0,20.0,100,Satisfactory,32.4,68.0,6.4,45.0,977.5,0.0,Monsoon
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2026-08-20 14:00:00,31.321907,75.578914,45.0,5.0,38.0,47.0,71.0,81.0,13.0,170,Moderately Polluted,32.3,66.0,9.1,335.0,976.6,0.0,Monsoon
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2026-08-20 14:00:00,30.736056,76.209694,51.0,7.0,28.0,33.0,76.0,49.0,15.0,82,Satisfactory,32.8,66.0,6.3,345.0,973.7,0.0,Monsoon
+India,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",2026-08-20 14:00:00,30.9028,75.8086,27.0,4.0,25.0,48.0,93.0,80.0,9.0,167,Moderately Polluted,33.6,63.0,7.0,339.0,975.5,0.0,Monsoon
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2026-08-20 14:00:00,30.649961,76.331442,61.0,5.0,24.0,40.0,108.0,101.0,9.0,237,Poor,33.3,65.0,6.3,325.0,973.8,0.0,Monsoon
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2026-08-20 14:00:00,30.349388,76.366642,31.0,4.0,14.0,19.0,54.0,29.0,9.0,54,Satisfactory,33.5,64.0,4.7,317.0,974.8,0.0,Monsoon
+India,Punjab,Rupnagar,"Ratanpura, Rupnagar - Ambuja Cements",2026-08-20 14:00:00,31.0325454,76.5623046,49.0,4.0,26.0,18.0,35.0,33.0,12.0,55,Satisfactory,33.6,60.0,4.0,342.0,972.7,0.0,Monsoon
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2026-08-20 14:00:00,26.470859,74.646594,23.0,6.0,18.0,16.0,94.0,61.0,11.0,103,Moderately Polluted,28.0,69.0,10.3,248.0,951.6,0.0,Monsoon
+India,Rajasthan,Alwar,"Moti Doongri, Alwar - RSPCB",2026-08-20 14:00:00,27.554793,76.611536,62.0,10.0,59.0,61.0,109.0,76.0,25.0,153,Moderately Polluted,33.1,57.0,7.3,9.0,973.0,0.0,Monsoon
+India,Rajasthan,Alwar,"Vigyan Nagar, Alwar - RSPCB",2026-08-20 14:00:00,27.598796,76.63861,50.0,10.0,13.0,21.0,115.0,40.0,7.0,110,Moderately Polluted,33.1,57.0,7.7,16.0,974.0,0.1,Monsoon
+India,Rajasthan,Banswara,"Rati Talai, Banswara - RSPCB",2026-08-20 14:00:00,23.55519,74.44001,19.0,3.0,26.0,25.0,74.0,29.0,9.0,74,Satisfactory,30.0,63.0,16.0,253.0,980.4,0.0,Monsoon
+India,Rajasthan,Baran,"Bamboliya, Baran - RSPCB",2026-08-20 14:00:00,25.106006,76.469948,48.0,6.0,26.0,45.0,71.0,23.0,6.0,71,Satisfactory,31.6,64.0,12.2,308.0,974.2,0.0,Monsoon
+India,Rajasthan,Barmer,"Railway Colony, Barmer - RSPCB",2026-08-20 14:00:00,25.747299,71.393989,14.0,4.0,6.0,31.0,71.0,25.0,1.0,71,Satisfactory,33.6,46.0,14.7,205.0,981.5,0.0,Monsoon
+India,Rajasthan,Bharatpur,"Krishna Nagar, Bharatpur - RSPCB",2026-08-20 14:00:00,27.215415,77.50873,24.0,7.0,9.0,34.0,42.0,28.0,4.0,47,Good,32.2,67.0,9.9,341.0,983.1,0.0,Monsoon
+India,Rajasthan,Bhilwara,"Pratap Nagar, Bhilwara - RSPCB",2026-08-20 14:00:00,25.339605,74.618883,28.0,7.0,15.0,40.0,103.0,50.0,7.0,102,Moderately Polluted,29.8,62.0,7.8,232.0,957.7,0.0,Monsoon
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi - RSPCB",2026-08-20 14:00:00,28.194909,76.862296,74.0,13.0,48.0,25.0,83.0,89.0,11.0,197,Moderately Polluted,32.5,60.0,5.8,321.0,973.3,0.0,Monsoon
+India,Rajasthan,Bikaner,"MM Ground, Bikaner - RSPCB",2026-08-20 14:00:00,28.018792,73.292658,30.0,4.0,15.5,27.0,61.0,39.0,9.0,65,Satisfactory,36.1,42.0,7.5,195.0,976.2,0.0,Monsoon
+India,Rajasthan,Bundi,"New Colony, Bundi - RSPCB",2026-08-20 14:00:00,25.435774,75.644272,13.0,6.0,24.0,30.0,78.0,34.0,6.0,78,Satisfactory,31.6,59.0,6.8,268.0,974.4,0.1,Monsoon
+India,Rajasthan,Chittorgarh,"Shastri Nagar, Chittorgarh - RSPCB",2026-08-20 14:00:00,24.892047,74.623527,8.0,12.0,12.0,36.0,98.0,82.0,6.0,173,Moderately Polluted,29.5,66.0,10.7,226.0,960.7,0.0,Monsoon
+India,Rajasthan,Churu,"Subash Chowk, Churu - RSPCB",2026-08-20 14:00:00,28.296139,74.961696,22.0,4.0,6.0,29.0,112.0,28.0,4.0,108,Moderately Polluted,35.4,48.0,4.0,201.0,970.8,0.0,Monsoon
+India,Rajasthan,Dausa,"Khatikan Mohalla, Dausa - RSPCB",2026-08-20 14:00:00,26.895552,76.334753,16.0,7.0,23.0,23.0,97.0,50.0,2.0,97,Satisfactory,32.9,56.0,7.2,360.0,965.9,0.2,Monsoon
+India,Rajasthan,Dholpur,"Raja Ganj, Dholpur - RSPCB",2026-08-20 14:00:00,26.699557,77.898881,30.0,5.0,9.0,29.0,45.0,40.0,4.0,67,Satisfactory,31.9,72.0,11.3,343.0,982.9,0.0,Monsoon
+India,Rajasthan,Dungarpur,"Bhoiwada, Dungarpur - RSPCB",2026-08-20 14:00:00,23.837789,73.714926,10.0,9.0,8.0,21.0,69.0,54.0,2.0,90,Satisfactory,29.7,65.0,17.4,254.0,973.6,0.0,Monsoon
+India,Rajasthan,Hanumangarh,"Housing Board, Hanumangarh - RSPCB",2026-08-20 14:00:00,29.61075,74.283608,21.0,5.0,7.0,24.0,75.0,39.0,3.0,75,Satisfactory,36.3,48.0,5.7,189.0,982.2,0.0,Monsoon
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2026-08-20 14:00:00,26.902909,75.836858,35.0,4.0,15.5,24.0,87.0,34.0,9.0,87,Satisfactory,32.2,55.0,5.4,310.0,954.4,0.0,Monsoon
+India,Rajasthan,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",2026-08-20 14:00:00,26.843698,75.766894,20.0,2.0,12.0,33.0,98.0,37.0,2.0,98,Satisfactory,32.0,57.0,6.5,304.0,960.2,0.1,Monsoon
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2026-08-20 14:00:00,26.9164092,75.7994901,40.0,25.0,37.0,31.0,98.0,72.0,14.0,140,Moderately Polluted,32.2,55.0,5.4,310.0,955.8,0.0,Monsoon
+India,Rajasthan,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",2026-08-20 14:00:00,26.786682,75.827928,31.0,3.0,32.0,45.0,103.0,78.0,8.0,160,Moderately Polluted,32.5,55.0,4.9,303.0,963.5,0.0,Monsoon
+India,Rajasthan,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",2026-08-20 14:00:00,26.960669,75.771817,66.0,7.0,21.0,9.0,44.0,44.0,4.0,73,Satisfactory,31.9,55.0,5.6,312.0,954.8,0.0,Monsoon
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2026-08-20 14:00:00,26.9502929,75.730943,11.0,9.0,27.0,27.0,95.0,67.0,15.0,123,Moderately Polluted,31.5,58.0,5.2,290.0,955.7,0.0,Monsoon
+India,Rajasthan,Jaisalmer,"Sadar Bazar, Jaisalmer - RSPCB",2026-08-20 14:00:00,26.912329,70.909168,18.0,6.0,6.0,20.0,94.0,35.0,3.0,94,Satisfactory,32.9,54.0,14.1,205.0,976.7,0.0,Monsoon
+India,Rajasthan,Jalore,"Mudtra Sili, Jalore - RSPCB",2026-08-20 14:00:00,25.344694,72.626208,13.0,3.0,6.0,26.0,75.0,29.0,3.0,75,Satisfactory,31.8,53.0,14.4,229.0,985.4,0.0,Monsoon
+India,Rajasthan,Jhalawar,"Rajlaxmi Nagar, Jhalawar - RSPCB",2026-08-20 14:00:00,24.588397,76.172782,50.0,5.0,24.0,28.0,65.0,55.0,8.0,92,Satisfactory,30.7,63.0,7.5,297.0,969.7,0.0,Monsoon
+India,Rajasthan,Jhunjhunu,"Indra Nagar, Jhunjhunu - RSPCB",2026-08-20 14:00:00,28.108988,75.386577,97.0,8.0,7.0,50.0,95.0,42.0,5.0,95,Satisfactory,33.8,55.0,0.5,135.0,966.0,0.1,Monsoon
+India,Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",2026-08-20 14:00:00,26.268249,73.0193853,17.0,5.0,23.0,13.0,83.0,53.0,9.0,88,Satisfactory,32.1,50.0,10.9,193.0,978.4,0.0,Monsoon
+India,Rajasthan,Jodhpur,"Digari Kalan, Jodhpur - RSPCB",2026-08-20 14:00:00,26.29581,73.082283,6.0,6.0,15.0,36.0,93.0,27.0,5.0,93,Satisfactory,31.9,51.0,12.5,196.0,979.9,0.0,Monsoon
+India,Rajasthan,Jodhpur,"Jhalamand, Jodhpur - RSPCB",2026-08-20 14:00:00,26.215415,73.070156,12.0,5.0,6.0,28.0,115.0,28.0,5.0,110,Moderately Polluted,31.8,53.0,11.7,193.0,981.8,0.0,Monsoon
+India,Rajasthan,Jodhpur,"Mandor, Jodhpur - RSPCB",2026-08-20 14:00:00,26.358805,73.047444,15.0,3.0,4.0,52.0,90.0,27.0,3.0,90,Satisfactory,31.9,53.0,13.6,195.0,977.0,0.0,Monsoon
+India,Rajasthan,Jodhpur,"Samrat Ashok Udhyan, Jodhpur - RSPCB",2026-08-20 14:00:00,26.253384,72.976571,8.0,2.0,15.5,18.0,78.0,26.0,4.0,78,Satisfactory,32.1,50.0,10.9,193.0,977.9,0.0,Monsoon
+India,Rajasthan,Karauli,"Satyawati Vihar, Karauli - RSPCB",2026-08-20 14:00:00,26.506177,77.025989,19.0,10.0,41.0,5.0,66.0,58.0,8.0,97,Satisfactory,31.7,63.0,10.3,357.0,973.2,0.0,Monsoon
+India,Rajasthan,Khairthal,"New Anaj Mandi, Khairthal - RSPCB",2026-08-20 14:00:00,27.8015617,76.6365217,76.0,3.0,31.0,38.0,125.0,105.0,1.0,250,Poor,32.4,61.0,5.8,5.0,970.0,0.0,Monsoon
+India,Rajasthan,Kota,"Dhanmandi, Kota - RSPCB",2026-08-20 14:00:00,25.16409,75.858137,10.0,2.0,19.0,26.0,69.0,24.0,8.0,69,Satisfactory,31.1,60.0,6.5,293.0,974.4,0.0,Monsoon
+India,Rajasthan,Kota,"Nayapura, Kota - RSPCB",2026-08-20 14:00:00,25.196024,75.855668,24.0,8.0,18.0,22.0,86.0,46.0,4.0,86,Satisfactory,31.3,61.0,6.0,295.0,975.2,0.0,Monsoon
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2026-08-20 14:00:00,25.14389,75.821256,24.0,4.0,15.5,13.0,98.0,61.0,10.0,103,Moderately Polluted,31.1,60.0,6.5,293.0,972.2,0.0,Monsoon
+India,Rajasthan,Nagaur,"Karni Colony, Nagaur - RSPCB",2026-08-20 14:00:00,27.213494,73.734444,17.0,3.0,8.0,24.0,108.0,33.0,4.0,105,Moderately Polluted,33.4,52.0,10.2,216.0,971.0,0.0,Monsoon
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2026-08-20 14:00:00,25.771061,73.340227,42.0,6.0,17.0,33.0,124.0,101.0,9.0,237,Poor,30.3,57.0,11.1,219.0,980.2,0.0,Monsoon
+India,Rajasthan,Pratapgarh,"Pragati Nagar, Pratapgarh - RSPCB",2026-08-20 14:00:00,24.041198,74.780702,11.0,3.0,9.0,28.0,87.0,49.0,1.0,87,Satisfactory,28.4,66.0,16.3,250.0,950.0,0.0,Monsoon
+India,Rajasthan,Rajsamand,"Dhoinda, Rajsamand - RSPCB",2026-08-20 14:00:00,25.03636,73.883502,8.0,11.0,12.0,36.0,78.0,49.0,5.0,82,Satisfactory,30.1,58.0,8.5,198.0,946.2,0.0,Monsoon
+India,Rajasthan,Sawai Madhopur,"Sahu Nagar, Sawai Madhopur - RSPCB",2026-08-20 14:00:00,26.031443,76.359327,34.0,5.0,16.0,29.0,98.0,52.0,5.0,98,Satisfactory,33.2,52.0,8.0,308.0,974.7,0.0,Monsoon
+India,Rajasthan,Sikar,"Radhakishan Pura, Sikar - RSPCB",2026-08-20 14:00:00,27.608912,75.153302,15.0,9.0,9.0,32.0,139.0,59.0,4.0,126,Moderately Polluted,32.3,56.0,5.1,260.0,956.8,0.0,Monsoon
+India,Rajasthan,Sirohi,"Vedhaynath Colony, Sirohi - RSPCB",2026-08-20 14:00:00,24.885261,72.857549,12.0,6.0,6.0,32.0,67.0,26.0,5.0,67,Satisfactory,30.8,56.0,14.4,234.0,971.0,0.0,Monsoon
+India,Rajasthan,Sri Ganganagar,"Old City, Sri Ganganagar - RSPCB",2026-08-20 14:00:00,29.931624,73.864511,26.0,9.0,47.0,33.0,123.0,37.0,4.0,115,Moderately Polluted,36.3,47.0,7.0,193.0,982.3,0.1,Monsoon
+India,Rajasthan,Tonk,"Shastri Nagar, Tonk - RSPCB",2026-08-20 14:00:00,26.159933,75.780517,104.0,4.0,12.0,46.0,135.0,56.0,3.0,123,Moderately Polluted,32.7,55.0,8.0,290.0,973.0,0.1,Monsoon
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2026-08-20 14:00:00,24.5886166,73.6321397,22.0,3.0,15.0,4.0,98.0,75.0,7.0,150,Moderately Polluted,28.3,59.0,9.9,237.0,934.3,0.0,Monsoon
+India,Sikkim,Gangtok,"Zero Point GICI, Gangtok - SSPCB",2026-08-20 14:00:00,27.33853,88.614099,2.0,1.0,8.0,2.0,61.0,39.0,1.0,65,Satisfactory,23.8,65.0,5.4,201.0,830.2,0.0,Monsoon
+India,Tamil Nadu,Chennai,"Arumbakkam, Chennai - TNPCB",2026-08-20 14:00:00,13.0664,80.2112,25.0,2.0,18.0,18.0,75.0,35.0,1.0,75,Satisfactory,35.9,45.0,9.7,294.0,1003.7,0.0,Monsoon
+India,Tamil Nadu,Chennai,"Kodungaiyur, Chennai - TNPCB",2026-08-20 14:00:00,13.1278,80.2642,30.0,4.0,13.0,30.0,54.0,40.0,6.0,67,Satisfactory,34.9,47.0,3.4,72.0,1004.6,0.5,Monsoon
+India,Tamil Nadu,Chennai,"Manali Village, Chennai - TNPCB",2026-08-20 14:00:00,13.1662,80.2584,36.0,2.0,19.0,89.0,44.0,31.0,15.0,89,Satisfactory,34.4,52.0,2.9,68.0,1004.2,0.0,Monsoon
+India,Tamil Nadu,Chennai,"Manali, Chennai - CPCB",2026-08-20 14:00:00,13.164544,80.26285,41.0,4.0,15.5,12.0,70.0,39.0,9.0,70,Satisfactory,34.4,52.0,2.9,68.0,1004.6,0.0,Monsoon
+India,Tamil Nadu,Chennai,"Perungudi, Chennai - TNPCB",2026-08-20 14:00:00,12.9533,80.2357,34.0,0.0,8.0,1.0,93.0,13.0,5.0,93,Satisfactory,35.1,49.0,9.2,286.0,1004.6,0.0,Monsoon
+India,Tamil Nadu,Chennai,"Royapuram, Chennai - TNPCB",2026-08-20 14:00:00,13.1036,80.2909,41.0,4.0,14.0,25.0,61.0,43.0,7.0,72,Satisfactory,34.9,47.0,3.4,72.0,1004.4,0.5,Monsoon
+India,Tamil Nadu,Chennai,"Velachery Res. Area, Chennai - CPCB",2026-08-20 14:00:00,13.0052189,80.2398125,25.0,3.0,12.0,11.0,89.0,54.0,6.0,90,Satisfactory,34.7,50.0,2.0,80.0,1003.1,0.1,Monsoon
+India,Tamil Nadu,Coimbatore,"SIDCO Kurichi, Coimbatore - TNPCB",2026-08-20 14:00:00,10.942451,76.978996,32.0,1.0,22.0,19.0,19.0,39.0,28.0,65,Satisfactory,28.4,73.0,13.7,214.0,965.3,0.3,Monsoon
+India,Tamil Nadu,Cuddalore,"Kudikadu, Cuddalore - TNPCB",2026-08-20 14:00:00,11.6829898,79.7532099,25.0,4.0,15.5,14.0,61.0,23.0,23.0,61,Satisfactory,33.0,61.0,5.6,173.0,1005.3,0.1,Monsoon
+India,Tamil Nadu,Gummidipoondi,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",2026-08-20 14:00:00,13.4127,80.1081,25.0,1.0,20.0,18.0,97.0,136.0,18.0,312,Very Poor,34.9,50.0,6.0,321.0,1003.0,0.1,Monsoon
+India,Tamil Nadu,Madurai,"Uchapatti, Madurai - TNPCB",2026-08-20 14:00:00,9.865935,78.022669,10.0,4.0,15.5,5.0,61.0,39.0,9.0,65,Satisfactory,35.3,39.0,4.5,268.0,990.4,0.0,Monsoon
+India,Tamil Nadu,Thoothukudi,"Meelavittan, Thoothukudi - TNPCB",2026-08-20 14:00:00,8.816428,78.099039,45.0,4.0,16.0,31.0,67.0,39.0,11.0,67,Satisfactory,32.8,52.0,19.3,140.0,1006.1,1.0,Monsoon
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2026-08-20 14:00:00,17.518,78.383,55.0,6.0,25.0,26.0,35.0,29.0,14.0,48,Good,28.9,58.0,18.4,296.0,942.2,0.0,Monsoon
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2026-08-20 14:00:00,17.460103,78.334361,14.0,2.0,12.0,11.0,18.0,19.0,4.0,32,Good,29.4,55.0,17.6,297.0,941.4,0.0,Monsoon
+India,Telangana,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",2026-08-20 14:00:00,17.470431,78.566959,29.0,3.0,12.0,24.0,54.0,34.0,9.0,57,Satisfactory,30.1,51.0,16.7,298.0,945.6,0.0,Monsoon
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2026-08-20 14:00:00,17.5184,78.278777,7.0,2.0,15.0,28.0,46.0,20.0,8.0,46,Good,29.1,57.0,18.5,300.0,947.0,0.0,Monsoon
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2026-08-20 14:00:00,17.5316895,78.218939,8.0,1.0,27.0,20.0,56.0,34.0,12.0,57,Satisfactory,29.1,57.0,18.5,300.0,948.1,0.0,Monsoon
+India,Telangana,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",2026-08-20 14:00:00,17.585705,78.126199,26.0,3.0,14.0,20.0,47.0,38.0,9.0,63,Satisfactory,29.6,57.0,17.7,298.0,948.7,0.0,Monsoon
+India,Telangana,Hyderabad,"Kokapet, Hyderabad - TSPCB",2026-08-20 14:00:00,17.393559,78.339194,21.0,2.0,11.0,17.0,47.0,35.0,6.0,58,Satisfactory,29.7,53.0,17.7,299.0,948.7,0.0,Monsoon
+India,Telangana,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",2026-08-20 14:00:00,17.544899,78.486949,10.0,3.0,15.0,12.0,58.0,32.0,4.0,58,Satisfactory,29.0,58.0,18.2,296.0,942.6,0.0,Monsoon
+India,Telangana,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",2026-08-20 14:00:00,17.429398,78.569354,29.0,4.0,13.0,25.0,65.0,40.0,12.0,67,Satisfactory,30.6,48.0,16.4,296.0,951.6,0.0,Monsoon
+India,Telangana,Hyderabad,"New Malakpet, Hyderabad - TSPCB",2026-08-20 14:00:00,17.37206,78.50864,22.0,2.0,12.0,19.0,52.0,36.0,7.0,60,Satisfactory,30.6,48.0,16.4,296.0,951.2,0.0,Monsoon
+India,Telangana,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",2026-08-20 14:00:00,17.528544,78.286195,25.0,3.0,13.0,24.0,70.0,44.0,16.0,73,Satisfactory,29.1,57.0,18.5,300.0,948.3,0.0,Monsoon
+India,Telangana,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",2026-08-20 14:00:00,17.4559458,78.4332152,35.0,4.0,31.0,14.0,61.0,22.0,9.0,61,Satisfactory,29.6,54.0,16.1,295.0,946.4,0.0,Monsoon
+India,Telangana,Hyderabad,"Somajiguda, Hyderabad - TSPCB",2026-08-20 14:00:00,17.417094,78.457437,14.0,4.0,18.0,18.0,53.0,46.0,10.0,77,Satisfactory,30.0,50.0,16.1,295.0,949.3,0.0,Monsoon
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2026-08-20 14:00:00,17.349694,78.451437,38.0,2.0,7.0,4.0,27.0,23.0,2.0,38,Good,30.0,50.0,17.6,296.0,950.4,0.0,Monsoon
+India,Tripura,Agartala,"Bardowali, Agartala - Tripura SPCB",2026-08-20 14:00:00,23.8175497,91.2726974,28.0,0.0,13.0,4.0,82.0,45.0,12.0,82,Satisfactory,32.5,67.0,6.5,180.0,999.6,0.0,Monsoon
+India,Uttar Pradesh,Agra,"Manoharpur, Agra - UPPCB",2026-08-20 14:00:00,27.23711,78.01936,20.0,2.0,31.0,11.0,81.0,111.0,13.0,270,Poor,32.8,66.0,7.8,356.0,983.9,0.0,Monsoon
+India,Uttar Pradesh,Agra,"Rohta, Agra - UPPCB",2026-08-20 14:00:00,27.106972,78.000111,22.0,6.0,16.0,16.0,62.0,38.0,13.0,63,Satisfactory,32.1,70.0,8.0,350.0,984.0,0.0,Monsoon
+India,Uttar Pradesh,Agra,"Sanjay Palace, Agra - UPPCB",2026-08-20 14:00:00,27.19865833,78.00598056,32.0,4.0,9.0,12.0,83.0,76.0,7.0,153,Moderately Polluted,32.2,70.0,7.2,348.0,983.7,0.0,Monsoon
+India,Uttar Pradesh,Agra,"Sector-3B Avas Vikas Colony, Agra - UPPCB",2026-08-20 14:00:00,27.19412,77.96237,11.0,8.0,35.0,16.0,73.0,52.0,27.0,87,Satisfactory,32.2,70.0,7.2,348.0,983.4,0.0,Monsoon
+India,Uttar Pradesh,Agra,"Shahjahan Garden, Agra - UPPCB",2026-08-20 14:00:00,27.169338,78.03582,22.0,1.0,25.0,1.0,42.0,28.0,73.0,91,Satisfactory,32.5,68.0,7.1,350.0,983.4,0.0,Monsoon
+India,Uttar Pradesh,Agra,"Shastripuram, Agra - UPPCB",2026-08-20 14:00:00,27.19862,77.92066,5.0,3.0,55.0,6.0,61.0,45.0,9.0,75,Satisfactory,31.9,73.0,9.1,346.0,983.4,0.0,Monsoon
+India,Uttar Pradesh,Baghpat,"Sardar Patel Inter College, Baghpat - UPPCB",2026-08-20 14:00:00,28.964949,77.278761,16.0,2.0,23.0,37.0,89.0,41.0,11.0,89,Satisfactory,32.4,77.0,1.7,283.0,977.8,0.1,Monsoon
+India,Uttar Pradesh,Baraut,"Nagar Palika Parishad, Baraut - UPPCB",2026-08-20 14:00:00,29.09956,77.26235,6.0,4.0,19.0,32.0,98.0,128.0,3.0,306,Very Poor,32.9,63.0,1.4,23.0,976.6,0.0,Monsoon
+India,Uttar Pradesh,Bareilly,"Civil Lines, Bareilly - UPPCB",2026-08-20 14:00:00,28.359581,79.414455,26.0,2.0,8.0,18.0,30.0,33.0,46.0,58,Satisfactory,32.2,74.0,4.6,13.0,982.4,0.0,Monsoon
+India,Uttar Pradesh,Bareilly,"Rajendra Nagar, Bareilly - UPPCB",2026-08-20 14:00:00,28.38910936,79.42963708,23.0,1.0,9.0,18.0,51.0,40.0,9.0,67,Satisfactory,32.8,68.0,3.2,344.0,982.5,0.0,Monsoon
+India,Uttar Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2026-08-20 14:00:00,28.406963,77.849831,40.0,10.0,22.0,36.0,87.0,50.0,12.0,87,Satisfactory,32.5,66.0,3.5,351.0,980.0,0.0,Monsoon
+India,Uttar Pradesh,Fatehpur Sikri,"Dadupura, Fatehpur Sikri - UPPCB",2026-08-20 14:00:00,27.097694,77.671335,24.0,2.0,8.0,18.0,67.0,56.0,11.0,93,Satisfactory,31.7,71.0,10.2,346.0,982.4,0.0,Monsoon
+India,Uttar Pradesh,Firozabad,"Nagla Bhau, Firozabad - UPPCB",2026-08-20 14:00:00,27.168897,78.37696,36.0,2.0,17.0,15.0,43.0,30.0,24.0,50,Good,32.5,67.0,9.1,335.0,983.7,0.1,Monsoon
+India,Uttar Pradesh,Firozabad,"Vibhab Nagar, Firozabad - UPPCB",2026-08-20 14:00:00,27.1594,78.3953,35.0,7.0,15.0,1.0,31.0,22.0,7.0,37,Good,32.5,67.0,9.1,335.0,983.6,0.1,Monsoon
+India,Uttar Pradesh,Gajraula,"Rajanpur, Gajraula - UPPCB",2026-08-20 14:00:00,28.829109,78.248796,43.0,1.0,16.0,10.0,55.0,44.0,11.0,73,Satisfactory,30.9,79.0,7.5,318.0,979.5,0.3,Monsoon
+India,Uttar Pradesh,Ghaziabad,"Govindpuram, Ghaziabad - UPPCB",2026-08-20 14:00:00,28.694528,77.494705,31.0,2.0,49.0,8.0,65.0,62.0,1.0,107,Moderately Polluted,32.9,65.0,4.2,324.0,978.9,0.0,Monsoon
+India,Uttar Pradesh,Ghaziabad,"Indirapuram, Ghaziabad - UPPCB",2026-08-20 14:00:00,28.646233,77.358075,16.0,7.0,30.0,26.0,58.0,54.0,10.0,90,Satisfactory,33.4,60.0,3.9,323.0,979.8,0.0,Monsoon
+India,Uttar Pradesh,Ghaziabad,"Loni, Ghaziabad - UPPCB",2026-08-20 14:00:00,28.757294,77.278792,60.0,4.0,41.0,29.0,116.0,57.0,18.0,111,Moderately Polluted,33.2,61.0,3.6,307.0,979.5,0.0,Monsoon
+India,Uttar Pradesh,Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB",2026-08-20 14:00:00,28.685382,77.453839,40.0,9.0,32.0,26.0,94.0,44.0,11.0,94,Satisfactory,32.9,65.0,4.2,324.0,978.8,0.0,Monsoon
+India,Uttar Pradesh,Ghaziabad,"Vasundhara, Ghaziabad - UPPCB",2026-08-20 14:00:00,28.6603346,77.3572563,36.0,9.0,39.0,39.0,120.0,75.0,17.0,150,Moderately Polluted,33.4,60.0,3.9,323.0,979.9,0.0,Monsoon
+India,Uttar Pradesh,Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB",2026-08-20 14:00:00,28.739153,77.273668,111.0,10.0,34.0,22.0,86.0,81.0,7.0,170,Moderately Polluted,33.2,61.0,3.6,307.0,979.7,0.0,Monsoon
+India,Uttar Pradesh,Ghaziabad,"Wave City, Ghaziabad - UPPCB",2026-08-20 14:00:00,28.646675,77.489049,46.0,4.0,18.0,8.0,61.0,39.0,2.0,65,Satisfactory,32.9,67.0,3.9,332.0,979.2,0.0,Monsoon
+India,Uttar Pradesh,Gorakhpur,"Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB",2026-08-20 14:00:00,26.730136,83.433859,5.0,4.0,15.5,20.0,61.0,39.0,9.0,65,Satisfactory,32.7,66.0,13.6,116.0,992.0,0.1,Monsoon
+India,Uttar Pradesh,Greater Noida,"Knowledge Park - III, Greater Noida - UPPCB",2026-08-20 14:00:00,28.47272,77.482,52.0,9.0,32.0,50.0,65.0,46.0,8.0,77,Satisfactory,32.6,66.0,4.3,332.0,980.9,0.1,Monsoon
+India,Uttar Pradesh,Greater Noida,"Knowledge Park - V, Greater Noida - UPPCB",2026-08-20 14:00:00,28.557054,77.453663,15.0,8.0,44.0,27.0,143.0,59.0,10.0,129,Moderately Polluted,32.7,68.0,3.6,333.0,979.2,0.1,Monsoon
+India,Uttar Pradesh,Hapur,"Anand Vihar, Hapur - UPPCB",2026-08-20 14:00:00,28.725645,77.749675,44.0,18.0,15.0,21.0,61.0,62.0,25.0,107,Moderately Polluted,32.4,63.0,6.3,342.0,978.9,0.2,Monsoon
+India,Uttar Pradesh,Jhansi,"Shivaji Nagar, Jhansi - UPPCB",2026-08-20 14:00:00,25.4547,78.6039,9.0,4.0,6.0,7.0,59.0,47.0,25.0,78,Satisfactory,28.8,81.0,12.4,327.0,976.0,0.1,Monsoon
+India,Uttar Pradesh,Kanpur,"FTI Kidwai Nagar, Kanpur - UPPCB",2026-08-20 14:00:00,26.428282,80.327067,29.0,3.0,26.0,11.0,37.0,31.0,24.0,52,Satisfactory,31.8,72.0,6.1,5.0,986.5,0.0,Monsoon
+India,Uttar Pradesh,Kanpur,"NSI Kalyanpur, Kanpur - UPPCB",2026-08-20 14:00:00,26.509954,80.249612,11.0,2.0,31.0,21.0,47.0,31.0,24.0,52,Satisfactory,32.0,72.0,2.5,8.0,987.1,0.2,Monsoon
+India,Uttar Pradesh,Kanpur,"Nehru Nagar, Kanpur - UPPCB",2026-08-20 14:00:00,26.4703136,80.3229863,51.0,4.0,47.0,17.0,26.0,29.0,11.0,59,Satisfactory,31.7,73.0,3.6,354.0,986.6,0.1,Monsoon
+India,Uttar Pradesh,Khora,"Prashant Garden, Khora - UPPCB",2026-08-20 14:00:00,28.61119,77.34206,45.0,6.0,21.0,7.0,97.0,115.0,5.0,283,Poor,33.4,60.0,3.9,323.0,980.0,0.0,Monsoon
+India,Uttar Pradesh,Khurja,"Kalindi Kunj, Khurja - UPPCB",2026-08-20 14:00:00,28.2348927,77.8683002,72.0,1.0,12.0,11.0,82.0,45.0,11.0,82,Satisfactory,32.6,67.0,3.3,319.0,980.7,0.0,Monsoon
+India,Uttar Pradesh,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",2026-08-20 14:00:00,26.766433,80.927299,24.0,3.0,12.0,38.0,34.0,33.0,38.0,55,Satisfactory,32.4,70.0,7.4,87.0,988.0,0.1,Monsoon
+India,Uttar Pradesh,Lucknow,"Gomti Nagar, Lucknow - UPPCB",2026-08-20 14:00:00,26.86812,81.005119,40.0,4.0,9.0,42.0,27.0,41.0,11.0,68,Satisfactory,32.3,72.0,7.0,94.0,988.2,0.0,Monsoon
+India,Uttar Pradesh,Lucknow,"Kendriya Vidyalaya, Lucknow - CPCB",2026-08-20 14:00:00,26.906111,80.948222,39.0,12.0,18.0,45.0,36.0,26.0,7.0,45,Good,32.5,69.0,7.0,90.0,988.2,0.1,Monsoon
+India,Uttar Pradesh,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",2026-08-20 14:00:00,26.90723,80.98579,14.0,6.0,31.0,10.0,33.0,30.0,29.0,50,Good,32.3,72.0,7.0,94.0,987.6,0.0,Monsoon
+India,Uttar Pradesh,Lucknow,"Lalbagh, Lucknow - CPCB",2026-08-20 14:00:00,26.8458805,80.9365541,32.0,14.0,17.0,45.0,35.0,42.0,6.0,70,Satisfactory,32.5,70.0,7.2,84.0,987.7,0.0,Monsoon
+India,Uttar Pradesh,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",2026-08-20 14:00:00,26.83399722,80.8917361,9.0,13.0,15.0,37.0,37.0,31.0,12.0,52,Satisfactory,32.5,70.0,7.2,84.0,987.4,0.0,Monsoon
+India,Uttar Pradesh,Mathura,"Pali Dungra, Mathura - UPPCB",2026-08-20 14:00:00,27.410954,77.550619,10.0,1.0,5.0,19.0,84.0,29.0,5.0,84,Satisfactory,32.4,66.0,9.6,348.0,982.6,0.0,Monsoon
+India,Uttar Pradesh,Meerut,"Ganga Nagar, Meerut - UPPCB",2026-08-20 14:00:00,28.999264,77.7590354,45.0,6.0,23.0,53.0,59.0,44.0,26.0,73,Satisfactory,32.2,68.0,5.2,360.0,977.8,0.0,Monsoon
+India,Uttar Pradesh,Meerut,"Jai Bhim Nagar, Meerut - UPPCB",2026-08-20 14:00:00,28.9535882,77.7622941,18.0,12.0,14.0,29.0,55.0,34.0,10.0,57,Satisfactory,32.3,69.0,5.6,4.0,978.3,0.0,Monsoon
+India,Uttar Pradesh,Meerut,"MIET College, Meerut - UPPCB",2026-08-20 14:00:00,28.972677,77.641018,60.0,4.0,25.0,13.0,90.0,57.0,3.0,95,Satisfactory,32.4,67.0,4.7,356.0,977.4,0.0,Monsoon
+India,Uttar Pradesh,Meerut,"Pallavpuram Phase 2, Meerut - UPPCB",2026-08-20 14:00:00,29.06351,77.709723,32.0,6.0,25.0,23.0,77.0,73.0,20.0,143,Moderately Polluted,31.8,72.0,3.6,3.0,977.3,0.1,Monsoon
+India,Uttar Pradesh,Modinagar,"SRM University, Modinagar - UPPCB",2026-08-20 14:00:00,28.798171,77.540243,17.0,3.0,20.0,8.0,87.0,62.0,12.0,107,Moderately Polluted,32.7,64.0,3.5,336.0,978.0,0.0,Monsoon
+India,Uttar Pradesh,Moradabad,"Buddhi Vihar, Moradabad - UPPCB",2026-08-20 14:00:00,28.83526,78.7446,18.0,5.0,29.0,22.0,74.0,48.0,34.0,80,Satisfactory,32.7,68.0,0.4,27.0,980.6,0.0,Monsoon
+India,Uttar Pradesh,Moradabad,"Eco Herbal Park, Moradabad - UPPCB",2026-08-20 14:00:00,28.840739,78.697531,14.0,7.0,21.0,23.0,58.0,57.0,9.0,95,Satisfactory,32.2,74.0,1.8,354.0,980.1,0.1,Monsoon
+India,Uttar Pradesh,Moradabad,"Employment Office, Moradabad - UPPCB",2026-08-20 14:00:00,28.88528,78.7388,14.0,3.0,23.0,25.0,54.0,60.0,32.0,100,Satisfactory,32.7,68.0,0.4,27.0,980.6,0.0,Monsoon
+India,Uttar Pradesh,Moradabad,"Jigar Colony, Moradabad - UPPCB",2026-08-20 14:00:00,28.856664,78.772638,40.0,6.0,25.0,22.0,71.0,61.0,41.0,103,Moderately Polluted,32.7,68.0,0.4,27.0,981.5,0.0,Monsoon
+India,Uttar Pradesh,Moradabad,"Kashiram Nagar, Moradabad - UPPCB",2026-08-20 14:00:00,28.849399,78.742362,37.0,4.0,25.0,16.0,66.0,62.0,63.0,107,Moderately Polluted,32.7,68.0,0.4,27.0,981.0,0.0,Monsoon
+India,Uttar Pradesh,Moradabad,"Transport Nagar, Moradabad - UPPCB",2026-08-20 14:00:00,28.802625,78.753728,40.0,5.0,24.0,66.0,76.0,39.0,21.0,76,Satisfactory,32.5,67.0,0.9,79.0,981.2,0.1,Monsoon
+India,Uttar Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2026-08-20 14:00:00,29.4723508,77.7194031,60.0,3.0,29.0,21.0,65.0,60.0,24.0,100,Satisfactory,31.2,79.0,2.1,195.0,975.1,0.1,Monsoon
+India,Uttar Pradesh,Noida,"Sector - 125, Noida - UPPCB",2026-08-20 14:00:00,28.5447608,77.3231257,33.0,9.0,30.0,26.0,107.0,56.0,7.0,105,Moderately Polluted,33.3,59.0,4.1,315.0,980.4,0.0,Monsoon
+India,Uttar Pradesh,Noida,"Sector - 62, Noida - IITM",2026-08-20 14:00:00,28.6245479,77.3577104,16.0,4.0,24.0,33.0,96.0,79.0,9.0,163,Moderately Polluted,33.4,60.0,3.9,323.0,980.2,0.0,Monsoon
+India,Uttar Pradesh,Noida,"Sector-1, Noida - UPPCB",2026-08-20 14:00:00,28.5898,77.3101,68.0,11.0,33.0,58.0,105.0,39.0,12.0,103,Moderately Polluted,33.3,60.0,3.7,309.0,979.8,0.0,Monsoon
+India,Uttar Pradesh,Noida,"Sector-116, Noida - UPPCB",2026-08-20 14:00:00,28.56923,77.393848,42.0,13.0,42.0,103.0,123.0,111.0,11.0,270,Poor,33.3,61.0,3.6,330.0,980.4,0.0,Monsoon
+India,Uttar Pradesh,Prayagraj,"Jhunsi, Prayagraj - UPPCB",2026-08-20 14:00:00,25.425602,81.917152,28.0,6.0,6.0,43.0,58.0,43.0,4.0,72,Satisfactory,28.6,85.0,15.4,101.0,989.5,0.3,Monsoon
+India,Uttar Pradesh,Prayagraj,"Motilal Nehru NIT, Prayagraj - UPPCB",2026-08-20 14:00:00,25.494,81.863,5.0,8.0,12.0,20.0,80.0,18.0,15.0,80,Satisfactory,30.0,79.0,13.0,104.0,989.2,0.1,Monsoon
+India,Uttar Pradesh,Prayagraj,"Nagar Nigam, Prayagraj - UPPCB",2026-08-20 14:00:00,25.44919916,81.82735986,16.0,4.0,5.0,13.0,36.0,17.0,9.0,36,Good,30.1,78.0,12.3,93.0,988.8,0.0,Monsoon
+India,Uttar Pradesh,Raebareli," Indira Nagar, Raebareli - NTPC Unchahar",2026-08-20 14:00:00,26.207781,81.245571,45.0,9.0,19.0,8.0,65.0,44.0,9.0,73,Satisfactory,32.2,73.0,7.1,60.0,988.2,0.0,Monsoon
+India,Uttar Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",2026-08-20 14:00:00,25.3505986,82.9083074,14.0,4.0,22.0,12.0,47.0,34.0,7.0,57,Satisfactory,31.5,74.0,10.1,121.0,991.0,0.1,Monsoon
+India,Uttar Pradesh,Varanasi,"Bhelupur, Varanasi - UPPCB",2026-08-20 14:00:00,25.301778,82.996789,8.0,1.0,8.0,6.0,74.0,64.0,37.0,113,Moderately Polluted,31.2,76.0,6.9,137.0,991.4,0.2,Monsoon
+India,Uttar Pradesh,Varanasi,"IESD Banaras Hindu University, Varanasi - UPPCB",2026-08-20 14:00:00,25.262326,82.995408,3.0,0.0,2.0,14.0,49.0,39.0,21.0,65,Satisfactory,31.2,76.0,6.9,137.0,991.4,0.2,Monsoon
+India,Uttar Pradesh,Varanasi,"Maldahiya, Varanasi - UPPCB",2026-08-20 14:00:00,25.32393,82.99687,18.0,0.0,3.0,5.0,78.0,37.0,30.0,78,Satisfactory,32.0,70.0,9.7,114.0,990.8,0.1,Monsoon
+India,Uttar Pradesh,Vrindavan,"Omex Eternity, Vrindavan - UPPCB",2026-08-20 14:00:00,27.571409,77.655757,5.0,8.0,27.0,16.0,45.0,50.0,34.0,83,Satisfactory,32.8,66.0,7.9,357.0,982.3,0.0,Monsoon
+India,Uttarakhand,Dehradun,"Doon University, Dehradun - UKPCB",2026-08-20 14:00:00,30.269444,78.044167,9.0,4.0,2.0,13.0,38.0,17.0,1.0,38,Good,29.4,74.0,3.1,40.0,938.4,0.2,Monsoon
+India,Uttarakhand,Kashipur,"Govt. Girls Inter College, Kashipur - UKPCB",2026-08-20 14:00:00,29.2124114,78.9611753,9.0,4.0,15.5,9.0,61.0,39.0,9.0,65,Satisfactory,31.8,77.0,2.2,270.0,976.4,0.0,Monsoon
+India,Uttarakhand,Rishikesh,"Shivaji Nagar, Rishikesh - UKPCB",2026-08-20 14:00:00,30.075911,78.2859547,37.0,4.0,7.0,14.0,10.0,2.0,1.0,14,Good,31.2,67.0,3.9,227.0,966.1,0.1,Monsoon
+India,West Bengal,Asansol,"Asansol Court Area, Asansol - WBPCB",2026-08-20 14:00:00,23.685297,86.945968,31.0,4.0,33.0,22.0,28.0,25.0,13.0,42,Good,32.8,63.0,5.8,144.0,986.6,0.0,Monsoon
+India,West Bengal,Asansol,"Evelyn Lodge, Asansol - WBPCB",2026-08-20 14:00:00,23.697936,86.944395,29.0,6.0,12.0,12.0,28.0,10.0,77.0,96,Satisfactory,32.7,66.0,6.3,145.0,986.2,0.0,Monsoon
+India,West Bengal,Asansol,"Mahabir Colliery, Asansol - WBPCB",2026-08-20 14:00:00,23.618183,87.105718,18.0,0.0,2.0,10.0,39.0,38.0,3.0,63,Satisfactory,33.1,61.0,6.2,154.0,989.9,0.1,Monsoon
+India,West Bengal,Asansol,"Trivenidevi Bhalotia College, Asansol - WBPCB",2026-08-20 14:00:00,23.616515,87.119133,51.0,6.0,7.0,5.0,30.0,32.0,38.0,53,Satisfactory,33.1,61.0,5.9,153.0,988.9,0.1,Monsoon
+India,West Bengal,Barrackpore,"SVSPA Campus, Barrackpore - WBPCB",2026-08-20 14:00:00,22.7605581,88.3617589,48.0,5.0,14.0,12.0,58.0,41.0,13.0,68,Satisfactory,31.4,72.0,10.5,187.0,1000.4,0.5,Monsoon
+India,West Bengal,Durgapur,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",2026-08-20 14:00:00,23.567923,87.306843,69.0,0.0,8.0,28.0,47.0,29.0,3.0,48,Good,32.8,65.0,5.6,140.0,991.2,0.1,Monsoon
+India,West Bengal,Durgapur,"PCBL Residential Complex, Durgapur - WBPCB",2026-08-20 14:00:00,23.508764,87.35444,40.0,2.0,74.0,18.0,41.0,35.0,12.0,92,Satisfactory,32.7,65.0,6.0,141.0,991.6,0.1,Monsoon
+India,West Bengal,Durgapur,"Womens College_City Center, Durgapur - WBPCB",2026-08-20 14:00:00,23.549395,87.300496,28.0,5.0,29.0,16.0,41.0,43.0,12.0,72,Satisfactory,32.8,65.0,5.6,140.0,991.0,0.1,Monsoon
+India,West Bengal,Haldia,"Priyambada Housing Estate, Haldia - WBPCB",2026-08-20 14:00:00,22.06047,88.109737,22.0,9.0,13.0,25.0,42.0,18.0,12.0,42,Good,31.4,73.0,10.9,171.0,1000.9,0.0,Monsoon
+India,West Bengal,Howrah,"Belur Math, Howrah - WBPCB",2026-08-20 14:00:00,22.629801,88.352017,18.0,4.0,33.0,9.0,72.0,42.0,7.0,72,Satisfactory,30.8,80.0,4.7,176.0,1000.6,0.1,Monsoon
+India,West Bengal,Howrah,"Botanical Garden, Howrah - WBPCB",2026-08-20 14:00:00,22.554954,88.292568,5.0,1.0,16.0,6.0,81.0,47.0,3.0,81,Satisfactory,30.7,80.0,5.6,176.0,1000.5,0.2,Monsoon
+India,West Bengal,Howrah,"Dasnagar, Howrah - WBPCB",2026-08-20 14:00:00,22.6025571,88.3105664,55.0,2.0,6.0,39.0,57.0,49.0,8.0,82,Satisfactory,30.8,80.0,4.7,176.0,1001.0,0.1,Monsoon
+India,West Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2026-08-20 14:00:00,22.611968,88.347422,32.0,3.0,54.0,21.0,73.0,45.0,9.0,75,Satisfactory,30.8,80.0,4.7,176.0,1000.6,0.1,Monsoon
+India,West Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2026-08-20 14:00:00,22.5687319,88.2797276,61.0,10.0,12.0,20.0,82.0,25.0,9.0,82,Satisfactory,30.8,80.0,4.7,176.0,1000.9,0.1,Monsoon
+India,West Bengal,Kolkata,"Ballygunge, Kolkata - WBPCB",2026-08-20 14:00:00,22.5367507,88.3638022,24.0,8.0,25.0,16.0,48.0,30.0,5.0,50,Good,30.7,80.0,5.6,176.0,1000.4,0.2,Monsoon
+India,West Bengal,Kolkata,"Bidhannagar, Kolkata - WBPCB",2026-08-20 14:00:00,22.58157048,88.41002457,44.0,5.0,15.0,29.0,50.0,27.0,10.0,50,Good,30.3,82.0,5.8,173.0,1000.6,0.4,Monsoon
+India,West Bengal,Kolkata,"Fort William, Kolkata - WBPCB",2026-08-20 14:00:00,22.55664,88.342674,3.0,8.0,23.0,52.0,47.0,45.0,5.0,75,Satisfactory,30.7,80.0,5.6,176.0,1000.4,0.2,Monsoon
+India,West Bengal,Kolkata,"Jadavpur, Kolkata - WBPCB",2026-08-20 14:00:00,22.49929,88.36917,32.0,12.0,35.0,12.0,59.0,54.0,5.0,90,Satisfactory,30.3,83.0,5.2,174.0,1000.7,0.5,Monsoon
+India,West Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2026-08-20 14:00:00,22.627847,88.380669,35.0,8.0,29.0,105.0,62.0,32.0,8.0,107,Moderately Polluted,30.3,82.0,5.8,173.0,1000.4,0.4,Monsoon
+India,West Bengal,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",2026-08-20 14:00:00,22.51106,88.35142,22.0,6.0,11.0,14.0,32.0,27.0,7.0,45,Good,30.7,80.0,5.6,176.0,1000.2,0.2,Monsoon
+India,West Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2026-08-20 14:00:00,26.6879226,88.4152495,24.0,16.0,122.0,18.0,38.0,21.0,13.0,142,Moderately Polluted,33.1,61.0,5.9,198.0,988.3,0.3,Monsoon

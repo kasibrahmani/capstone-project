@@ -1,0 +1,19 @@
+{
+  "MAE":1.95,
+  "RMSE":3.96,
+  "R2":0.994,
+  "model":"Random Forest Regressor",
+  "features":[
+    "CO",
+    "NH3",
+    "NO2",
+    "OZONE",
+    "PM10",
+    "PM2.5",
+    "SO2",
+    "Temperature",
+    "Humidity",
+    "Wind_Speed",
+    "Season"
+  ]
+}
