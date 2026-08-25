@@ -10,7 +10,11 @@ import numpy as np
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
+import requests
 import streamlit as st
+import streamlit as st
+
+OPENAQ_API_KEY = st.secrets["OPENAQ_API_KEY"]
 
 try:
     import folium
@@ -18,6 +22,12 @@ try:
     MAP_AVAILABLE = True
 except ImportError:
     MAP_AVAILABLE = False
+
+try:
+    from streamlit_js_eval import get_geolocation
+    GEOLOCATION_AVAILABLE = True
+except ImportError:
+    GEOLOCATION_AVAILABLE = False
 
 st.set_page_config(page_title="Air Quality Intelligence", page_icon="🌍", layout="wide")
 ROOT = Path(__file__).parent
@@ -29,6 +39,8 @@ METRICS_PATH = ROOT / "model" / "metrics.json"
 FEATURES = ["CO", "NH3", "NO2", "OZONE", "PM10", "PM2.5", "SO2", "Temperature", "Humidity", "Wind_Speed", "Season"]
 COLORS = {"Good": "#2E7D32", "Satisfactory": "#66BB6A", "Moderate": "#FBC02D", "Poor": "#F57C00", "Very Poor": "#D32F2F", "Severe": "#7B1FA2"}
 PAGES = ["🏠 Dashboard", "🌫️ Current Air Quality", "🏭 Pollution Drivers", "🗺️ AQI Map", "🚨 Alerts & Warnings", "📄 Reports", "💬 AI Assistant", "⚙️ About"]
+
+PAGES.extend(["\U0001f4e1 Live Air Quality", "\U0001f916 Live AQI Prediction", "\U0001f4c8 AQI Trends", "\U0001f9e0 AQI Explanation"])
 
 st.markdown("""<style>
 html, body, [class*="css"] {font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;color:#111827;}
@@ -152,6 +164,258 @@ def compact_chart(fig, height=300):
     fig.update_yaxes(title_font=dict(size=11), tickfont=dict(size=10), gridcolor="#e5e7eb")
     return fig
 
+# Live OpenAQ support is deliberately isolated from the existing manual pipeline.
+OPENAQ_BASE = "https://api.openaq.org/v3"
+LIVE_PARAMETERS = {"pm25": "PM2.5", "pm10": "PM10", "no2": "NO2", "so2": "SO2", "co": "CO", "o3": "OZONE", "nh3": "NH3"}
+
+def openaq_api_key():
+    """Return the server-side secret without ever displaying it."""
+    return st.secrets["OPENAQ_API_KEY"] if "OPENAQ_API_KEY" in st.secrets else None
+
+@st.cache_data(ttl=300, show_spinner=False)
+def openaq_request(path, api_key, params=None):
+    try:
+        response = requests.get(f"{OPENAQ_BASE}{path}", headers={"X-API-Key": api_key}, params=params or {}, timeout=12)
+        if response.status_code == 429:
+            return {"_error": "The live air-quality service is temporarily rate limited."}
+        response.raise_for_status()
+        return response.json()
+    except requests.RequestException:
+        return {"_error": "Live air-quality service is temporarily unavailable."}
+    except ValueError:
+        return {"_error": "Live air-quality service returned an unreadable response."}
+
+def distance_km(lat1, lon1, lat2, lon2):
+    radius = 6371.0088
+    a = np.sin(np.radians(lat2-lat1)/2)**2 + np.cos(np.radians(lat1))*np.cos(np.radians(lat2))*np.sin(np.radians(lon2-lon1)/2)**2
+    return float(2 * radius * np.arcsin(np.sqrt(a)))
+
+def location_coordinates(location):
+    coords = location.get("coordinates") or {}
+    try:
+        return float(coords["latitude"]), float(coords["longitude"])
+    except (KeyError, TypeError, ValueError):
+        return None
+
+def latest_pollutants(results):
+    values, observed = {}, {}
+    for item in results:
+        parameter = item.get("parameter") or {}
+        name = str(parameter.get("name", "")).lower()
+        if name not in LIVE_PARAMETERS or item.get("value") is None:
+            continue
+        try:
+            values[LIVE_PARAMETERS[name]] = {"value": float(item["value"]), "unit": parameter.get("units") or "", "parameter": name}
+            dt = item.get("datetime") or item.get("datetimeTo") or {}
+            observed[LIVE_PARAMETERS[name]] = dt.get("utc") or dt.get("local") or "Not available"
+        except (TypeError, ValueError):
+            continue
+    return values, observed
+
+def fetch_live_station(latitude, longitude):
+    key = openaq_api_key()
+    if not key:
+        return {"error": "Live air quality needs an OpenAQ API key in Streamlit Secrets."}
+    payload = openaq_request("/locations", key, {"coordinates": f"{latitude},{longitude}", "radius": 25000, "limit": 100, "page": 1})
+    if payload.get("_error"):
+        return {"error": payload["_error"]}
+    nearby = []
+    for item in payload.get("results", []):
+        coords = location_coordinates(item)
+        if coords:
+            nearby.append((distance_km(latitude, longitude, *coords), item, coords))
+    if not nearby:
+        return {"error": "No nearby monitoring station was found."}
+    distance, station, coords = min(nearby, key=lambda item: item[0])
+    latest = openaq_request(f"/locations/{station['id']}/latest", key, {"limit": 100, "page": 1})
+    if latest.get("_error"):
+        return {"error": latest["_error"]}
+    pollutants, observed = latest_pollutants(latest.get("results", []))
+    provider = station.get("provider") or {}
+    return {"latitude": latitude, "longitude": longitude, "accuracy": st.session_state.get("live_accuracy"), "station": station,
+            "station_latitude": coords[0], "station_longitude": coords[1], "distance_km": distance,
+            "provider": provider.get("name") if isinstance(provider, dict) else str(provider or "Not available"),
+            "pollutants": pollutants, "observed": observed,
+            "last_updated": max(observed.values(), default=station.get("datetimeLast", {}).get("utc", "Not available"))}
+
+def safe_live_model_frame(df, live):
+    """Use measured values only when their units match the dataset's mass-concentration scale."""
+    frame, fallbacks = {}, []
+    for feature in FEATURES:
+        if feature == "Season":
+            frame[feature] = st.session_state["Season"]
+            continue
+        measurement = live.get("pollutants", {}).get(feature)
+        unit = str(measurement.get("unit", "")).replace("³", "3").lower() if measurement else ""
+        compatible = measurement and ("µg/m3" in unit or "ug/m3" in unit or "μg/m3" in unit)
+        if compatible:
+            frame[feature] = measurement["value"]
+        else:
+            frame[feature] = value_range(df, feature, 10)[2]
+            fallbacks.append(feature if not measurement else f"{feature} (unit not compatible with the model)")
+    return pd.DataFrame([frame]), fallbacks
+
+def display_manual_fallback(message):
+    st.warning(message)
+    st.info("Use the existing manual inputs in the sidebar, then select **Predict AQI**.")
+
+def resolve_browser_location():
+    if st.button("📍 Use My Live Location", type="primary", key="live_location_button"):
+        st.session_state["request_live_location"] = True
+    if not st.session_state.get("request_live_location"):
+        return None
+    if not GEOLOCATION_AVAILABLE:
+        display_manual_fallback("Browser geolocation requires the optional `streamlit-js-eval` package.")
+        return None
+    try:
+        raw = get_geolocation(component_key="openaq_browser_location")
+    except TypeError:
+        raw = get_geolocation()
+    except Exception:
+        display_manual_fallback("Browser location could not be requested. Check browser location permission.")
+        return None
+    coords = (raw or {}).get("coords", raw or {}) if isinstance(raw, dict) else {}
+    try:
+        st.session_state["live_accuracy"] = coords.get("accuracy")
+        return float(coords["latitude"]), float(coords["longitude"])
+    except (KeyError, TypeError, ValueError):
+        st.caption("Waiting for browser location permission…")
+        return None
+
+def live_air_quality_page():
+    st.title("📡 Live Air Quality")
+    st.caption("Finds the nearest available OpenAQ monitoring station; it is not a measurement at your exact location.")
+    location = resolve_browser_location()
+    if not location:
+        return
+    live = fetch_live_station(*location)
+    st.session_state["live_air_data"] = live
+    if live.get("error"):
+        display_manual_fallback(live["error"])
+        return
+    st.subheader("📍 Current Location")
+    a, b, c = st.columns(3); a.metric("Latitude", f"{live['latitude']:.5f}"); b.metric("Longitude", f"{live['longitude']:.5f}"); c.metric("Location accuracy", "Not available" if live["accuracy"] is None else f"{live['accuracy']:.0f} m")
+    station = live["station"]
+    st.subheader("📡 Nearest Monitoring Station")
+    st.write(f"**{station.get('name', 'Unnamed station')}** · {station.get('locality') or station.get('city') or 'Locality not available'}")
+    st.caption(f"Provider: {live['provider']} · Distance: {live['distance_km']:.1f} km · Coordinates: {live['station_latitude']:.5f}, {live['station_longitude']:.5f} · Last updated: {live['last_updated']}")
+    st.info("These measurements are from the nearest available monitoring station.")
+    rows = []
+    for name in ["PM2.5", "PM10", "NO2", "SO2", "CO", "OZONE", "NH3"]:
+        item = live["pollutants"].get(name)
+        rows.append({"Pollutant": name.replace("OZONE", "O₃"), "Latest value": "Not available" if not item else f"{item['value']:g} {item['unit']}", "Observed": live["observed"].get(name, "Not available")})
+    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+    st.caption(f"Data source: OpenAQ · Station: {station.get('name', 'Unnamed station')} · Last updated: {live['last_updated']} · Distance: {live['distance_km']:.1f} km")
+
+def get_live_data_or_fallback():
+    live = st.session_state.get("live_air_data")
+    if not live or live.get("error"):
+        display_manual_fallback("Use **Live Air Quality** first to retrieve a station reading.")
+        return None
+    return live
+
+def live_prediction_page(df):
+    st.title("🤖 Live AQI Prediction")
+    live = get_live_data_or_fallback()
+    if not live:
+        return
+    frame, fallbacks = safe_live_model_frame(df, live)
+    rows = [{"Input": f.replace("OZONE", "O₃").replace("_", " "), "Value": frame.iloc[0][f], "Source": "Nearest station" if f not in fallbacks and not any(x.startswith(f + " ") for x in fallbacks) else "Dataset median fallback"} for f in FEATURES]
+    rows.extend([{"Input": "Wind Direction", "Value": "Not available", "Source": "Not reported by OpenAQ"}, {"Input": "Pressure", "Value": "Not available", "Source": "Not reported by OpenAQ"}, {"Input": "Rainfall", "Value": "Not available", "Source": "Not reported by OpenAQ"}])
+    st.subheader("🌫️ Live Input Values"); st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+    if fallbacks:
+        st.info("Fallback values used from the existing dataset medians: " + ", ".join(fallbacks) + ".")
+    model = load_model()
+    if model is None:
+        display_manual_fallback("The existing AQI model could not be loaded.")
+        return
+    try:
+        result = max(0, round(float(model.predict(frame)[0])))
+    except Exception:
+        display_manual_fallback("Live values could not safely be prepared for the existing model.")
+        return
+    prediction = {"aqi": result, "category": category(result), "time": datetime.now().strftime("%d %b %Y, %H:%M")}
+    st.session_state["live_prediction"] = prediction
+    st.subheader("🤖 ML MODEL"); st.markdown("↓")
+    color = COLORS[prediction["category"]]
+    st.markdown(f"<div class='result' style='background:{color}'><small>LIVE MODEL PREDICTION</small><h2>{result}</h2><b>{prediction['category']}</b><div class='result-description'>Prediction timestamp: {prediction['time']}</div></div>", unsafe_allow_html=True)
+
+def aqi_trends_page():
+    st.title("📈 AQI Trends")
+    live = get_live_data_or_fallback()
+    if not live:
+        return
+    period = st.selectbox("Time range", ["6 hours", "12 hours", "24 hours", "7 days"], key="trend_period")
+    sensors = openaq_request(f"/locations/{live['station']['id']}/sensors", openaq_api_key(), {"limit": 100, "page": 1})
+    if sensors.get("_error"):
+        st.info("Historical data is not available for this station.")
+        return
+    hours = {"6 hours": 6, "12 hours": 12, "24 hours": 24, "7 days": 168}[period]
+    since = (pd.Timestamp.now(tz="UTC") - pd.Timedelta(hours=hours)).isoformat()
+    series = []
+    for sensor in sensors.get("results", []):
+        param = str((sensor.get("parameter") or {}).get("name", "")).lower()
+        if param not in LIVE_PARAMETERS:
+            continue
+        history = openaq_request(f"/sensors/{sensor['id']}/hours", openaq_api_key(), {"datetime_from": since, "limit": 1000, "page": 1})
+        for item in history.get("results", []):
+            try:
+                series.append({"Time": (item.get("datetimeFrom") or item.get("datetime") or {}).get("utc"), "Pollutant": LIVE_PARAMETERS[param].replace("OZONE", "O₃"), "Value": float(item["value"])})
+            except (TypeError, ValueError, KeyError):
+                continue
+    trend = pd.DataFrame(series).dropna(subset=["Time"]) if series else pd.DataFrame()
+    if trend.empty:
+        st.info("Historical data is not available for this station.")
+        return
+    trend["Time"] = pd.to_datetime(trend["Time"], utc=True)
+    st.plotly_chart(compact_chart(px.line(trend, x="Time", y="Value", color="Pollutant", title=f"Station pollutant trends — {period}")), use_container_width=True)
+    if st.session_state.get("live_prediction"):
+        prediction = st.session_state["live_prediction"]
+        st.caption(f"Current live-model AQI: {prediction['aqi']} ({prediction['category']}). An AQI history is not shown unless the station/API supplies enough model inputs at each historical time; values are never fabricated.")
+    else:
+        st.caption("AQI history is not calculated from incomplete station records; the chart shows only retrieved pollutant history.")
+    insights = []
+    for pollutant, group in trend.groupby("Pollutant"):
+        group = group.sort_values("Time")
+        if len(group) > 1 and group.iloc[0].Value != 0:
+            change = (group.iloc[-1].Value/group.iloc[0].Value-1)*100
+            if pollutant == "PM2.5": insights.append(f"PM2.5 is {'increasing' if change > 5 else 'decreasing' if change < -5 else 'relatively stable'} ({change:+.0f}%).")
+    if insights: st.info(" ".join(insights))
+    else: st.info("Current station history is available, but there are not enough comparable points for a trend insight.")
+
+def aqi_explanation_page(df):
+    st.title("🧠 AQI Explanation")
+    live = get_live_data_or_fallback()
+    if not live:
+        return
+    prediction = st.session_state.get("live_prediction")
+    if prediction:
+        st.write(f"Current AQI: **{prediction['aqi']}** · **{prediction['category']}**")
+    else:
+        st.info("Run **Live AQI Prediction** to see a model AQI alongside this explanation.")
+    available = {k: v["value"] for k, v in live["pollutants"].items() if "g/m" in str(v.get("unit", "")).lower()}
+    if not available:
+        st.info("No compatible mass-concentration pollutant values are available to rank.")
+        return
+    model = load_model(); estimator = getattr(model, "named_steps", {}).get("regressor") if model is not None else None
+    label = "Correlation / analytical importance"
+    scores = pd.Series(available, dtype=float)
+    if hasattr(estimator, "feature_importances_"):
+        try:
+            names = model.named_steps["preprocessor"].get_feature_names_out()
+            importances = pd.Series(estimator.feature_importances_, index=names)
+            weights = {feature: float(importances[[n for n in importances.index if n.endswith("__" + feature)]].sum()) for feature in available}
+            scores = scores * pd.Series(weights)
+            label = "Model feature importance weighted indicator"
+        except Exception:
+            pass
+    ranked = scores.sort_values().reset_index(); ranked.columns = ["Pollutant", "Indicator"]
+    st.subheader("🧠 Main Pollution Drivers"); st.caption(label + ". This is not an exact causal contribution.")
+    st.plotly_chart(compact_chart(px.bar(ranked, x="Indicator", y="Pollutant", orientation="h", title="Available pollutant indicators", color_discrete_sequence=["#5b5bd6"])), use_container_width=True)
+    strongest = ranked.iloc[-1, 0]
+    st.write(f"{strongest.replace('OZONE', 'O₃')} is currently the strongest pollution indicator in the available station data.")
+    st.caption("Weather, wind, and rainfall influence cannot be assessed here because OpenAQ station measurements do not provide those values.")
+
 def dashboard(df, p):
     st.title("Air Quality Level Prediction"); st.caption("AI-powered air quality monitoring and prediction for India")
     metrics(p); st.markdown("<div style='height:10px'></div>", unsafe_allow_html=True)
@@ -234,6 +498,21 @@ def reports(p):
 def get_ai_response(question, prediction):
     """Return a topic-specific local answer without needing an external AI service."""
     q = question.lower().strip()
+    live = st.session_state.get("live_air_data")
+    if live and not live.get("error"):
+        live_prediction = st.session_state.get("live_prediction")
+        if any(term in q for term in ["current aqi", "current air quality", "live aqi"]):
+            if live_prediction:
+                return f"The latest nearest-station model prediction is AQI {live_prediction['aqi']} ({live_prediction['category']}) at {live_prediction['time']}."
+            return "Live station measurements are available, but a live model prediction has not been run yet. Open Live AQI Prediction to calculate one."
+        for phrase, feature in [("pm2.5", "PM2.5"), ("pm10", "PM10"), ("no2", "NO2"), ("so2", "SO2"), ("ozone", "OZONE"), ("o3", "OZONE"), ("nh3", "NH3"), ("ammonia", "NH3")]:
+            if phrase in q and any(word in q for word in ["current", "live", "level", "highest", "how much"]):
+                item = live["pollutants"].get(feature)
+                return f"The nearest station reports {feature.replace('OZONE', 'O₃')} as {item['value']:g} {item['unit']}." if item else "This pollutant is not reported by the nearest station."
+        if any(term in q for term in ["which pollutant is highest", "highest pollutant"]):
+            if live["pollutants"]:
+                name, item = max(live["pollutants"].items(), key=lambda pair: pair[1]["value"])
+                return f"Among the available station readings (which may use different units), {name.replace('OZONE', 'O₃')} has the largest reported numeric value: {item['value']:g} {item['unit']}."
     has_prediction = prediction["aqi"] is not None
     current = (f"Your predicted AQI is {prediction['aqi']}, classified as {prediction['category']}. "
                f"{description(prediction['category'])}" if has_prediction else
@@ -314,6 +593,9 @@ def about(df):
     st.markdown("User Input  →  Data Validation  →  Feature Preparation  →  Machine Learning Model  →  AQI Prediction  →  AQI Category  →  Visualization & Alerts")
     st.subheader("Project Features")
     st.write("AQI Prediction · Current Air Quality Dashboard · Pollution Driver Analysis · Interactive India AQI Map · AQI Alerts & Warnings · Prediction Reports · AI Air Quality Assistant")
+    st.subheader("Live Data Capabilities")
+    st.write("Live location can locate the nearest OpenAQ monitoring station and show its reported measurements. Live AQI Prediction sends compatible station values to the existing trained model, using clearly labelled dataset-median fallbacks only where the model needs unavailable inputs. AQI Trends shows only retrieved station history, while AQI Explanation labels analytical/model indicators without claiming causation. Manual sidebar prediction remains available whenever live data is unavailable.")
+    st.caption("The OpenAQ API key is read only from Streamlit Secrets and is never shown in the application or stored in source code.")
     st.subheader("Disclaimer")
     st.caption("This application is developed as an academic machine-learning project for air-quality analysis and prediction. Predictions are estimates generated by the trained model and are not a substitute for official air-quality monitoring or professional health advice.")
 
@@ -327,4 +609,8 @@ elif page==PAGES[3]: map_page(df)
 elif page==PAGES[4]: alerts(p)
 elif page==PAGES[5]: reports(p)
 elif page==PAGES[6]: assistant_page(p)
-else: about(df)
+elif page==PAGES[7]: about(df)
+elif page==PAGES[8]: live_air_quality_page()
+elif page==PAGES[9]: live_prediction_page(df)
+elif page==PAGES[10]: aqi_trends_page()
+else: aqi_explanation_page(df)
